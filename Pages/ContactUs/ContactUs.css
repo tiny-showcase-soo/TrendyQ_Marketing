@@ -182,6 +182,10 @@ body{
 
 @media (max-width: 600px){
 
+    .phone > div{
+        width: 85%;
+    }
+
     .phone > div > div > h1{
         font-size: 1.1rem;
     }
@@ -250,6 +254,10 @@ body{
 }
 
 @media (max-width: 600px){
+
+    .email > div{
+        width: 85%;
+    }
 
     .email > div > div > h1{
         font-size: 1.1rem;
@@ -320,6 +328,10 @@ body{
 
 @media (max-width: 600px){
 
+    .office > div{
+        width: 85%;
+    }
+
     .office > div > div > h1{
         font-size: 1.1rem;
     }
@@ -382,6 +394,10 @@ body{
         flex-direction: column;
         justify-content: center;
         margin: 15px 0 0 0;
+    }
+
+    .footer > :nth-child(1){
+        margin-top: 15px;
     }
 
     .footer > :nth-child(2) > a{
