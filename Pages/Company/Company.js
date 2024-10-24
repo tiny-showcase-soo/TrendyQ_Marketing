@@ -47,3 +47,4 @@ closedropdown.onclick = function(){
     body.style.overflowY = "auto"
     smoothscroll.paused(false)
 }
+
