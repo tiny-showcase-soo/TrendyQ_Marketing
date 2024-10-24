@@ -146,12 +146,12 @@ body{
 }
 
 .categories > div{
-    display: flex;
+    display: none; /*temporary*/
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
     height: 80%;
-    width: 80%;
+    width: 0;
     border-radius: 1rem;
     border: 2px solid black;
 }
