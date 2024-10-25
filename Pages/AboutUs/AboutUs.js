@@ -48,3 +48,6 @@ closedropdown.onclick = function(){
     smoothscroll.paused(false)
 }
 
+//mission
+
+

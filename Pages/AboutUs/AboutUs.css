@@ -127,3 +127,96 @@ body{
     }
 }
 
+/* mission */
+
+.mission{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: max-content;
+    margin: 2rem 0 2rem 0;
+}
+
+.mission > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 1rem;
+    width: 70%;
+}
+
+.mission > div > div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: max-content;
+    margin: 2rem;
+}
+
+/* footer */
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: black;
+    height: 50px;
+}
+
+.footer > :nth-child(1){
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: auto;
+}
+
+.footer > :nth-child(2){
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.footer > :nth-child(2) > a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.7rem;
+    margin: 0 1rem 0 1rem;
+}
+
+.footer > :nth-child(1) > p{
+    color: white;
+    font-size: 0.7rem;
+}
+
+@media(max-width: 600px){
+
+    .footer{
+        flex-direction: column-reverse;
+    }
+
+    .footer > :nth-child(1){
+        flex-direction: column;
+        justify-content: center;
+        margin: 15px 0 0 0;
+    }
+
+    .footer > :nth-child(1){
+        margin-top: 15px;
+    }
+
+    .footer > :nth-child(2) > a{
+        font-size: 0.5rem;
+    }
+
+    .footer > :nth-child(1) > p{
+        font-size: 0.5rem;
+    }
+
+}
