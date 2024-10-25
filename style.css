@@ -259,7 +259,7 @@ body{
     justify-content: center;
     align-items: center;
     width: 100vw;
-    height: 700px;
+    height: 75vh;
     margin-top: 2rem;
 }
 
@@ -306,7 +306,7 @@ body{
 .slideshow > div > :nth-child(2) > img{
     width: 50%; /* 50% for 2 products */
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 @keyframes arrowcolorchange {
@@ -492,7 +492,7 @@ body{
 .quote > img{
     width: 70%;
     height: 90%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 1rem;
 }
 
