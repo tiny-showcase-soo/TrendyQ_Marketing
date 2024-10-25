@@ -128,11 +128,11 @@ setInterval(function(){
 
     slideindex++
 
-    if(slideindex == 5){
+    if(slideindex == 3){ // max index 3 for 2 products
 
         slideindex = 1
 
-        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) + 400}%`
+        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) + 200}%` // +200% for 2 products
 
     }
 
@@ -150,11 +150,11 @@ arrowright.onclick = function(){
 
     slideindex++
 
-    if(slideindex == 5){
+    if(slideindex == 3){
 
         slideindex = 1
 
-        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) + 400}%`
+        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) + 200}%`
 
     }
 
@@ -174,9 +174,9 @@ arrowleft.onclick = function(){
 
     if(slideindex == 0){
 
-        slideindex = 4
+        slideindex = 2
 
-        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) - 400}%`
+        slideshow.style.left = `${(parseFloat(slideshow.style.left) || 0) - 200}%`
 
     }
 
