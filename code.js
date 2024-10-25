@@ -188,7 +188,7 @@ arrowleft.onclick = function(){
 const discoverbtn = document.querySelectorAll(':is(.discover > div) > div > div:nth-child(2) > a')
 const discoverspan = document.querySelectorAll(':is(.discover > div) > div > div:nth-child(2) > a > span')
 
-for(let i = 0; i < 4; i++){
+for(let i = 0; i < 2; i++){ // i < 2 for 2 products
 
     discoverbtn[i].addEventListener("mouseover", function(cursor){
 
