@@ -538,7 +538,7 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100%;
+    width: 100%; 
     height: max-content;
 }
 
@@ -547,7 +547,7 @@ body{
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
-    width: 100%;
+    width: 60%; /* 60% for 2 products */
     height: max-content;
 }
 
