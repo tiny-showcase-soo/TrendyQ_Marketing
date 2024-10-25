@@ -85,7 +85,7 @@ missionspacing.style.height = `${navbarheight}px`
 
 const body = document.querySelector('body')
 const dropdown = document.querySelector('.dropdown')
-const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-child(8)')
+const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-child(6)')
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
 opendropdown.onclick = function(){

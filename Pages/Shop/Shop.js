@@ -32,7 +32,7 @@ gsap.to(navbar, {
 
 const body = document.querySelector('body')
 const dropdown = document.querySelector('.dropdown')
-const opendropdown = document.querySelector('.navbar > :nth-child(8)')
+const opendropdown = document.querySelector('.navbar > :nth-child(6)')
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
 opendropdown.onclick = function(){

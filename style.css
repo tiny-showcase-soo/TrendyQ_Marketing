@@ -105,13 +105,13 @@ body{
     color: black;
 }
 
-.navbar > :nth-child(2) > :nth-child(8){
+.navbar > :nth-child(2) > :nth-child(6){
     display: none;
     margin-right: 2rem;
     transition: fill 0.5s linear;
 }
 
-.navbar > :nth-child(2) > :nth-child(8):hover{
+.navbar > :nth-child(2) > :nth-child(6):hover{
     fill: black;
 }
 
@@ -128,7 +128,7 @@ body{
     .navbar > :nth-child(2) > a{
         display: none;
     }
-    .navbar > :nth-child(2) > :nth-child(8){
+    .navbar > :nth-child(2) > :nth-child(6){
         display: flex;
         margin: 0 2rem 0 auto;
     }
