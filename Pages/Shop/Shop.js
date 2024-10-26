@@ -92,3 +92,8 @@ const showproducts = function(item){
 }
 
 showproducts(product)
+
+const removeautofocus = document.querySelector('.navbar > :nth-child(2) > div > input[autofocus]');
+if (removeautofocus) {
+  removeautofocus.removeAttribute('autofocus');
+}
