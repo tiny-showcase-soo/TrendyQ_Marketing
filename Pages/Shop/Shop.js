@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
+//gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
 /* Scroll Smooth */
 
