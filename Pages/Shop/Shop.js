@@ -1,5 +1,10 @@
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
+window.addEventListener('load', () => {
+    // Force focus on the body to prevent input focus
+    document.body.focus();
+  });
+
 /* Scroll Smooth */
 
 const smoothscroll = ScrollSmoother.create({
@@ -92,8 +97,3 @@ const showproducts = function(item){
 }
 
 showproducts(product)
-
-const removeautofocus = document.querySelector('.navbar > :nth-child(2) > div > input[autofocus]');
-if (removeautofocus) {
-  removeautofocus.removeAttribute('autofocus');
-}
