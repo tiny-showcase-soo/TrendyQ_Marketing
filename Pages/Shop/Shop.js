@@ -32,7 +32,7 @@ gsap.to(navbar, {
 
 const body = document.querySelector('body')
 const dropdown = document.querySelector('.dropdown')
-const opendropdown = document.querySelector('.navbar > :nth-child(6)')
+const opendropdown = document.querySelector('.navbar > :nth-child(1) > :nth-child(6)')
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
 opendropdown.onclick = function(){
@@ -47,3 +47,48 @@ closedropdown.onclick = function(){
     body.style.overflowY = "auto"
     smoothscroll.paused(false)
 }
+
+/* products view */
+
+const searchbar = document.querySelector('.navbar > :nth-child(2) > div > input')
+
+const product = [{
+    image: "../../Images/product12.jpg",
+    name: 'B Queen',
+    link: '../ProductDetails/B\ Queen/BQueen.html',
+},
+{
+    image: "../../Images/product11.jpg",
+    name: 'Red Plus',
+    link: '../ProductDetails/RedPlus/RedPlus.html',
+}]
+
+const productfilter1 = [...new Set(product.map(item => item))]
+
+
+searchbar.addEventListener('keyup', function(input){
+
+    const inputdata = input.target.value.toLowerCase()
+    const matchedproduct = [...new Set(productfilter1.filter(item => item.name.toLowerCase().includes(inputdata)))]
+
+    showproducts(matchedproduct)
+
+})
+
+const showproducts = function(item){
+
+    const productsection = document.querySelector('.product > div').innerHTML = item.map(productresult => {
+
+        return `
+            <div>
+                <img src = "${productresult.image}"/>
+                <p>${productresult.name}</p>
+                <a href = "${productresult.link}">DETAILS</a>
+            </div>
+        `
+
+    })
+
+}
+
+showproducts(product)
