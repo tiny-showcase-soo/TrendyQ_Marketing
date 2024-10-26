@@ -157,6 +157,12 @@ body{
     margin: 2rem;
 }
 
+@media (max-width: 600px){
+    .mission > div{
+        width: 80%;
+    }
+}
+
 /* footer */
 
 .footer{
