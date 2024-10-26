@@ -162,7 +162,7 @@ body{
     background-color: transparent;
     border: none;
     margin-left: 1rem;
-    pointer-events: auto;
+    z-index: 11;
 }
 
 .navbar > :nth-child(2) > div > svg{
