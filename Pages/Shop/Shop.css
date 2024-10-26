@@ -168,9 +168,13 @@ body{
     margin-right: 1rem;
 }
 
+/*
+
 .navbar > :nth-child(2) > div > input:focus{
     outline: none;
 }
+
+*/
 
 .product{
     display: flex;
