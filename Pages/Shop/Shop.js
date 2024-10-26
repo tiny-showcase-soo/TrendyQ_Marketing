@@ -1,10 +1,5 @@
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
-window.addEventListener('load', () => {
-    // Force focus on the body to prevent input focus
-    document.body.focus();
-  });
-
 /* Scroll Smooth */
 
 const smoothscroll = ScrollSmoother.create({
