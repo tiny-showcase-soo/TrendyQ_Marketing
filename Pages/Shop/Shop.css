@@ -155,7 +155,7 @@ body{
     align-items: center;
     width: 100%;
     height: 50px;
-    background: linear-gradient(90deg, gray, white, gray);
+    background-color: black;
 }
 
 .navbar > :nth-child(2) > div{
@@ -163,11 +163,12 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    border: 2px solid black;
+    border: 2px solid white;
     border-radius: 3rem;
 }
 
 .navbar > :nth-child(2) > div > input{
+    color: white;
     width: 300px;
     height: 40px;
     background-color: transparent;
