@@ -1,33 +1,38 @@
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
 /* Scroll Smooth */
+const laptopwidth = gsap.matchMedia()
 
-const smoothscroll = ScrollSmoother.create({
-    smooth: 1.5,
-    wrapper: ".wrap",
-    content: ".content",
-    ignoreMobileResize: false,
-    smoothTouch: 0.5,
-    smooth: 1,
+laptopwidth.add('(min-width: 1100px)', function(){
+    const smoothscroll = ScrollSmoother.create({
+        smooth: 1.5,
+        wrapper: ".wrap",
+        content: ".content",
+        ignoreMobileResize: false,
+        smoothTouch: 0.5,
+        smooth: 1,
+    })
 })
 
 /* navbar */
 
 const navbar = document.querySelector(".navbar")
-/*
-gsap.to(navbar, {
-    scrollTrigger: {
-        normalizeScroll: true,
-        anticipatePin: 1,
-        trigger: navbar,
-        pin: true,
-        pinSpacing: false,
-        toggleActions: "play none none none",
-        start: "top top",
-        end: "+=4500"
-    }
+
+laptopwidth.add('(min-width: 1100px)', function(){
+    gsap.to(navbar, {
+        scrollTrigger: {
+            normalizeScroll: true,
+            anticipatePin: 1,
+            trigger: navbar,
+            pin: true,
+            pinSpacing: false,
+            toggleActions: "play none none none",
+            start: "top top",
+            end: "+=4500"
+        }
+    })
 })
-*/
+
 /* drop down */
 
 const body = document.querySelector('body')
