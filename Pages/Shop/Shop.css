@@ -100,7 +100,7 @@ body{
 /* drop down */
 
 .dropdown{
-    position: fixed;
+    position: absolute;
     display: none;
     flex-direction: column;
     justify-content: center;

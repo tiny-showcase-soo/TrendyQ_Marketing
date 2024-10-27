@@ -43,14 +43,12 @@ const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 opendropdown.onclick = function(){
     dropdown.style.top = `${window.pageYOffset}px`
     dropdown.style.display = "flex"
-    smoothscroll.paused(true)
     body.style.overflowY = "hidden"
 }
 
 closedropdown.onclick = function(){
     dropdown.style.display = "none"
     body.style.overflowY = "auto"
-    smoothscroll.paused(false)
 }
 
 /* products view */
