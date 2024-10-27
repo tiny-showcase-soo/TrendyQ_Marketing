@@ -90,7 +90,7 @@ const showproducts = function(item){
             </div>
         `
 
-    })
+    }).join('')
 
 }
 
