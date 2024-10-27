@@ -163,6 +163,42 @@ body{
     }
 }
 
+/* values */
+
+.values{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: max-content;
+    margin: 2rem 0 2rem 0;
+}
+
+.values > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 1rem;
+    width: 70%;
+}
+
+.values > div > div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    margin: 2rem;
+}
+
+@media (max-width: 600px){
+    .values > div{
+        width: 80%;
+    }
+}
+
 /* footer */
 
 .footer{
