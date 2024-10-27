@@ -1,4 +1,4 @@
-//gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
 /* Scroll Smooth */
 
@@ -14,7 +14,7 @@ const smoothscroll = ScrollSmoother.create({
 /* navbar */
 
 const navbar = document.querySelector(".navbar")
-
+/*
 gsap.to(navbar, {
     scrollTrigger: {
         normalizeScroll: true,
@@ -27,7 +27,7 @@ gsap.to(navbar, {
         end: "+=4500"
     }
 })
-
+*/
 /* drop down */
 
 const body = document.querySelector('body')
