@@ -17,6 +17,7 @@ body{
     justify-content: center;
     width: 100vw;;
     height: max-content;
+    margin-bottom: 2rem;
 }
 
 .navbar > :nth-child(1){
@@ -209,12 +210,14 @@ body{
     align-items: center;
     width: max-content;
     height: max-content;
+    border-radius: 1rem;
+    background: linear-gradient(130deg, red, orange);
+    margin: 1rem;
 }
 
 .product > div > div > img{
     width: 200px;
     height: 200px;
-    border: 2px solid black;
     border-radius: 1rem;
     margin: 1rem;
 }
@@ -229,7 +232,7 @@ body{
     padding: 10px 20px 10px 20px;
     border: 2px solid black;
     border-radius: 2rem;
-    background: linear-gradient(90deg, orange, red);
+    background-color: white;
     margin: 1rem;
 }
 
