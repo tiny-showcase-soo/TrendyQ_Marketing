@@ -458,6 +458,7 @@ body{
 }
 
 :is(.discover > div > div > div > a) > span{
+    opacity: 0;
     position: absolute;
     width: 2px;
     height: 2px;

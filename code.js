@@ -204,8 +204,9 @@ for(let i = 0; i < 2; i++){ // i < 2 for 2 products
         discoverspan[i].style.top = `${y1-y2}px`
 
         gsap.to(discoverspan[i], {
-            duration: 1,
-            scale: 100,
+            duration: 0.7,
+            scale: 140,
+            opacity: 1,
         })
 
     })
@@ -213,7 +214,8 @@ for(let i = 0; i < 2; i++){ // i < 2 for 2 products
     discoverbtn[i].addEventListener("mouseleave", function(){
         gsap.to(discoverspan[i], {
             duration: 1,
-            scale: 0
+            scale: 0,
+            opacity: 0
         })
     })
 
