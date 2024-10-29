@@ -867,6 +867,7 @@ Their Awards section goes here
     width: 100vw;
     height: max-content;
     background-color: black;
+    border: 1px solid black;
 }
 
 .summary > div{
@@ -976,6 +977,7 @@ Their Awards section goes here
     width: 100vw;
     height: max-content;
     background-color: black;
+    border: 1px solid black;
 }
 
 .footer > div{
@@ -1050,6 +1052,7 @@ Their Awards section goes here
     width: 100vw;
     height: max-content;
     background-color: black;
+    border: 1px solid black;
 }
 
 .copyright > p{
