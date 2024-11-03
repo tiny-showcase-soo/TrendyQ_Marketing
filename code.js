@@ -197,7 +197,7 @@ for(let i = 0; i < discoverbtn.length; i++){
         scrollTrigger: {
             trigger: discoverbtn[i],
             scrub: false,
-            start: "top bottom-=100",
+            start: "top bottom-=50",
             end: "bottom top+=200",
             toggleActions: "play reverse play reverse"
     
