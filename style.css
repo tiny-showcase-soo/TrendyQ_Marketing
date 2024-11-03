@@ -399,7 +399,7 @@ body{
         height: 10vh;
     }
     .topic > h1{
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
     .topic > p{
         font-size: 0.7rem;
@@ -665,7 +665,7 @@ body{
     }
 
     .toppicktitlephone > h1{
-        font-size: 1.1rem;
+        font-size: 1rem;
         margin: 2rem;
     }
 
@@ -687,10 +687,6 @@ body{
 
     .toppickphone > img:nth-child(1){
         z-index: 1;
-    }
-
-    .toppick > div > :nth-child(1) > h1{
-        font-size: 1.1rem;
     }
 
     .shopnowphone{
@@ -760,7 +756,7 @@ Their Awards section goes here
 @media (max-width: 600px) {
 
     .member > div > h1{
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     .member > div > a{
