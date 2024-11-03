@@ -30,7 +30,7 @@ body{
     flex-direction: row;
     width: 72.5%;
     height: 30px;
-    background-color: rgba(230, 230, 230, 0.5);
+    background-color: rgba(230, 230, 230, 0.8);
 }
 
 .navbar > :nth-child(1) > a{
