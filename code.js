@@ -186,40 +186,26 @@ arrowleft.onclick = function(){
 // Discover
 
 const discoverbtn = document.querySelectorAll(':is(.discover > div) > div > div:nth-child(2) > a')
-const discoverspan = document.querySelectorAll(':is(.discover > div) > div > div:nth-child(2) > a > span')
 
-for(let i = 0; i < 2; i++){ // i < 2 for 2 products
+for(let i = 0; i < discoverbtn.length; i++){
 
-    discoverbtn[i].addEventListener("mouseover", function(cursor){
-
-        const x1 = cursor.clientX
-        const y1 = cursor.clientY
-
-        const x2 = discoverbtn[i].getBoundingClientRect().left
-        const y2 = discoverbtn[i].getBoundingClientRect().top
-
-        discoverbtn[i].appendChild(discoverspan[i])
-
-        discoverspan[i].style.left = `${x1-x2}px`
-        discoverspan[i].style.top = `${y1-y2}px`
-
-        gsap.to(discoverspan[i], {
-            duration: 0.7,
-            scale: 140,
-            opacity: 1,
-        })
-
-    })
-
-    discoverbtn[i].addEventListener("mouseleave", function(){
-        gsap.to(discoverspan[i], {
-            duration: 1,
-            scale: 0,
-            opacity: 0
-        })
-    })
+    gsap.to(discoverbtn[i],{
+        background: "linear-gradient(90deg, rgb(209, 0, 0) , rgb(230, 75, 191))",
+        color: "white",
+        borderColor: "white",
+        duration: 1,
+        scrollTrigger: {
+            trigger: discoverbtn[i],
+            scrub: false,
+            start: "top bottom-=100",
+            end: "bottom top+=200",
+            toggleActions: "play reverse play reverse"
+    
+        }
+    })    
 
 }
+
 
 // Top pick phone
 
