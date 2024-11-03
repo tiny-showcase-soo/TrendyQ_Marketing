@@ -126,7 +126,7 @@ body{
     }
 
     .navbar > :nth-child(1) > a{
-        font-size: 0.55rem;
+        font-size: 0.6rem;
     }
 
     .navbar > :nth-child(2){
@@ -149,6 +149,10 @@ body{
 }
 
 @media (max-width: 600px){
+
+    .navbar > :nth-child(1) > a{
+        font-size: 0.5rem;
+    }
 
     .navbar > :nth-child(2) > :nth-child(1){
         margin: 0 auto 0 0.5rem;
