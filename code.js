@@ -206,6 +206,14 @@ for(let i = 0; i < discoverbtn.length; i++){
 
 }
 
+    gsap.to(discoverbtn, {
+        y: -5,
+        duration: 0.7,
+        yoyo: true,
+        repeat: -1,
+    })
+
+
 
 // Top pick phone
 
