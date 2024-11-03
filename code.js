@@ -39,7 +39,7 @@ window.addEventListener('scroll', function(){
         gsap.to(".navbar > :nth-child(2)" , {
 
             duration: 0.5,
-            height: 90
+            height: 73
 
         })
 
@@ -71,7 +71,7 @@ window.addEventListener('scroll', function(){
         gsap.to(".navbar > :nth-child(2)" , {
 
             duration: 0.5,
-            height: 110
+            height: 90
 
         })
 
