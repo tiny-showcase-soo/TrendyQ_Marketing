@@ -336,6 +336,9 @@ body{
     .slideshow > div{
         width: 80%;
     }
+    .slideshow > div > :nth-child(1) > svg{
+        transform: scale(0.35);
+    }
 }
 
 @media (max-width: 600px){
@@ -344,6 +347,9 @@ body{
     }
     .slideshow > div{
         width: 90%;
+    }
+    .slideshow > div > :nth-child(1) > svg{
+        transform: scale(0.4);
     }
 }
 
@@ -447,10 +453,8 @@ body{
 
 :is(.discover > div > div > div) > a{
     position: relative;
-    color: rgb(15, 15, 15);;
+    color: white;
     text-decoration: none;
-    background: white;
-    border: 2px solid rgb(15, 15, 15);;
     padding: 5%;
     border-radius: 2rem;
 }
