@@ -87,12 +87,12 @@ body{
     justify-content: flex-end;
     border-radius: 0px 0px 10px 10px;
     width: 72.5%;
-    height: max-content;
+    height: 110px;
     background: linear-gradient(90deg,  rgb(180, 0, 0), red);
 }
 
 .navbar > :nth-child(2) > :nth-child(1){
-    margin: 0 2rem 0 2rem;
+    margin: 4px 2rem 4px 2rem;
 }
 
 .navbar > :nth-child(2) > :nth-child(2){

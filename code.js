@@ -25,27 +25,67 @@ const topbarheight = parseFloat(getComputedStyle(topbar).height)
 const navbarnotop = document.querySelector('.navbar > :nth-child(2)')
 const navbar = document.querySelector(".navbar")
 
-
-
 window.addEventListener('scroll', function(){
 
-    if(this.window.scrollY >= 1900){
+    if(this.window.scrollY >= 1500){
 
         gsap.to(navbarnotop, {
 
             duration: 0.5,
-            y: -30,
+            y: -40,
+
+        })
+
+        gsap.to(".navbar > :nth-child(2)" , {
+
+            duration: 0.5,
+            height: 90
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
+
+            scale: 0.8,
+            duration: 0.5
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+            scale: 0.8,
+            duration: 0.5
 
         })
 
     }
 
-    if(this.window.scrollY <= 1900){
+    if(this.window.scrollY <= 1500){
 
         gsap.to(navbarnotop, {
 
             duration: 0.5,
             y: 0,
+
+        })
+
+        gsap.to(".navbar > :nth-child(2)" , {
+
+            duration: 0.5,
+            height: 110
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
+
+            scale: 1,
+            duration: 0.5
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+            scale: 1,
+            duration: 0.5
 
         })
 
