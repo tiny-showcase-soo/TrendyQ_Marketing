@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Send+Flowers&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Send+Flowers&display=swap');
 
 *{
     padding: 0;
@@ -7,8 +7,8 @@
 
 body{
     overflow-x: hidden;
-    font-family: "Akaya Telivigala", system-ui;
-    font-weight: 400;
+    font-family: "Josefin Sans", serif;
+    font-optical-sizing: auto;
     font-style: normal;
     min-height: 100vh;
 }
