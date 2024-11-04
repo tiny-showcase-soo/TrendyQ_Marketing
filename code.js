@@ -218,7 +218,7 @@ const discoverbtn = document.querySelectorAll(':is(.discover > div) > div > div:
 for(let i = 0; i < discoverbtn.length; i++){
 
     gsap.to(discoverbtn[i],{
-        background: "linear-gradient(90deg, rgb(180, 0, 0), rgb(210, 0, 0) 80%)",
+        background: "linear-gradient(90deg, rgb(180, 0, 0), rgb(220, 0, 0) 80%)",
         color: "white",
         borderColor: "white",
         duration: 1,
