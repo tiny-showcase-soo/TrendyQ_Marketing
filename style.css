@@ -200,6 +200,12 @@ body{
         align-items: flex-end;
         background: linear-gradient(135deg, rgba(220, 0, 0, 0.8) 20%, rgb(180, 0, 0));
     }
+    .dropdown > svg{
+        margin-right: 1rem;
+    }
+    .dropdown > a{
+        margin-right: 1rem;
+    }
 }
 
 @media (max-width: 600px){
