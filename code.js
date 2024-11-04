@@ -119,8 +119,8 @@ const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
 const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-child(6)')
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
-dropdownclipP.setAttribute("cx" , `${dropdownWidth/2}px`)
-dropdownclipP.setAttribute("cy" , `${dropdownHeight/2}px`)
+dropdownclipP.setAttribute("cx" , `${dropdownWidth}px`)
+dropdownclipP.setAttribute("cy" , 0)
 
 let dropdownMaxSide = 0
 
