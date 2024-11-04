@@ -83,7 +83,7 @@ body{
     flex-direction: row;
     align-items: center;
     justify-content: flex-end;
-    border-radius: 0px 0px 12px 12px;
+    border-radius: 0px 0px 11px 11px;
     width: 72.5%;
     height: 90px;
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0) 70%);
@@ -281,7 +281,7 @@ body{
     position: relative;
     width: 70%;
     height: 90%;
-    border-radius: 12px;
+    border-radius: 11px;
     overflow: hidden;
 }
 
@@ -454,7 +454,7 @@ body{
     width: 80%;
     height: 100%;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 11px;
 }
 
 :is(.discover > div > div > div) > a{
@@ -462,7 +462,7 @@ body{
     color: white;
     text-decoration: none;
     padding: 5%;
-    border-radius: 12px;
+    border-radius: 11px;
 }
 
 @media (min-width: 600px) and (max-width: 1100px){
@@ -492,7 +492,7 @@ body{
     width: 70%;
     height: 90%;
     object-fit: contain;
-    border-radius: 12px;
+    border-radius: 11px;
 }
 
 @media (min-width: 600px) and (max-width: 1100px){
@@ -780,7 +780,7 @@ Their Awards section goes here
     width: 70%;
     height: max-content;
     margin: 2rem;
-    border-radius: 12px;
+    border-radius: 11px;
     background: radial-gradient(rgb(220, 0, 0) 60%, rgb(180, 0, 0));
 }
 
@@ -932,7 +932,7 @@ Their Awards section goes here
 .summary > div > :nth-child(1) > img{
     width: 150px;
     height: 150px;
-    border-radius: 12px;
+    border-radius: 11px;
 }
 
 @media (max-width: 1100px){
