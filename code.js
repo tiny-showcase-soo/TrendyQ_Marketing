@@ -145,7 +145,7 @@ opendropdown.onclick = function(){
     {
 
         duration: 1,
-        attr: {r: dropdownMaxSide}
+        attr: {r: dropdownMaxSide * 1.2}
 
     })
 
@@ -158,7 +158,7 @@ closedropdown.onclick = function(){
     gsap.fromTo(dropdownclipP, {
 
         duration: 1,
-        attr: {r: dropdownMaxSide}
+        attr: {r: dropdownMaxSide * 1.2}
 
     },
     {
