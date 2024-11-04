@@ -112,21 +112,66 @@ missionspacing.style.height = `${navbarheight}px`
 // drop down
 
 const body = document.querySelector('body')
+const dropdownclipP = document.querySelector('#dropdownclipP > circle')
 const dropdown = document.querySelector('.dropdown')
+const dropdownWidth = parseFloat(getComputedStyle(dropdown).width)
+const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
 const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-child(6)')
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
+
+dropdownclipP.setAttribute("cx" , `${dropdownWidth/2}px`)
+dropdownclipP.setAttribute("cy" , `${dropdownHeight/2}px`)
+
+let dropdownMaxSide = 0
+
+if(dropdownHeight > dropdownWidth){
+    dropdownMaxSide = dropdownHeight
+}else{
+    dropdownMaxSide = dropdownWidth
+}
 
 opendropdown.onclick = function(){
     dropdown.style.top = `${window.pageYOffset}px`
     dropdown.style.display = "flex"
     smoothscroll.paused(true)
     body.style.overflowY = "hidden"
+
+    gsap.fromTo(dropdownclipP, {
+
+        duration: 1,
+        attr: {r: 0}
+
+    },
+    {
+
+        duration: 1,
+        attr: {r: dropdownMaxSide}
+
+    })
+
 }
 
 closedropdown.onclick = function(){
-    dropdown.style.display = "none"
     body.style.overflowY = "auto"
     smoothscroll.paused(false)
+
+    gsap.fromTo(dropdownclipP, {
+
+        duration: 1,
+        attr: {r: dropdownMaxSide}
+
+    },
+    {
+
+        duration: 1,
+        attr: {r: 0}
+
+    })
+
+    setTimeout(function(){
+        dropdown.style.display = "none"
+    }, 1000)
+
 }
 
 /*
