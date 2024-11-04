@@ -146,8 +146,6 @@ gsap.to(dropdown, {
 
 const arrowleft = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(1)')
 const arrowright = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(2)')
-const arrowleftcolor = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(1) > g > :nth-child(2)')
-const arrowrightcolor = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(2) > g > :nth-child(2)')
 const slideshow = document.querySelector('.slideshow > div > :nth-child(2)')
 
 let slideindex = 1
@@ -170,12 +168,6 @@ setInterval(function(){
 
 arrowright.onclick = function(){
 
-    arrowrightcolor.style.animation = "arrowcolorchange 1s ease"
-    
-    setTimeout(function(){
-        arrowrightcolor.style.animation = ""
-    }, 1000)
-
     slideindex++
 
     if(slideindex == 3){
@@ -191,12 +183,6 @@ arrowright.onclick = function(){
 }
 
 arrowleft.onclick = function(){
-
-    arrowleftcolor.style.animation = "arrowcolorchange 1s ease"
-
-    setTimeout(function(){
-        arrowleftcolor.style.animation = ""
-    }, 1000)
 
     slideindex--
 
