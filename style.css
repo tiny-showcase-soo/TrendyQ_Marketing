@@ -218,7 +218,7 @@ body{
 @media (max-width: 600px){
     .dropdown{
         align-items: center;
-        background: radial-gradient(rgb(220, 0, 0) 60%, rgb(180, 0, 0));
+        background: radial-gradient(rgb(220, 0, 0), rgb(180, 0, 0) 50%);
     }
 }
 
