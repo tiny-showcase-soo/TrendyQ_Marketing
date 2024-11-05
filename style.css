@@ -939,7 +939,7 @@ Their Awards section goes here
 @media (max-width: 1100px){
 
     .summary > div{
-        width: 100%;
+        width: 90%;
     }
 
     .summary > div > :nth-child(2){
@@ -1040,7 +1040,7 @@ Their Awards section goes here
 @media(max-width: 1100px){
 
     .footer > div{
-        width: 100%;
+        width: 90%;
     }
 
 }
@@ -1092,7 +1092,7 @@ Their Awards section goes here
 @media(max-width: 1100px){
 
     .copyright > div{
-        width: 100%;
+        width: 90%;
     }
 
 }
