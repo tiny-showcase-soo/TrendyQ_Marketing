@@ -408,9 +408,11 @@ body{
     }
     .topic > h2{
         font-size: 1rem;
+        letter-spacing: -0.5px;
     }
     .topic > p{
         font-size: 0.55rem;
+        letter-spacing: -0.2px;
     }
 }
 
