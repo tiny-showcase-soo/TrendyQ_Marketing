@@ -120,7 +120,7 @@ const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-chil
 const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
 dropdownclipP.setAttribute("cx" , `${dropdownWidth}px`)
-dropdownclipP.setAttribute("cy" , 0)
+dropdownclipP.setAttribute("cy" , 80)
 
 let dropdownMaxSide = 0
 
