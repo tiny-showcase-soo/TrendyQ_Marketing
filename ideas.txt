@@ -1,3 +1,6 @@
-1. Scroll Trigger pin can have no end value define
-2. use if(window.scrollY >= 3000) for Top Bar
-3. for the dropdoiwn nav bar try using border radius, width and height to make the motion. 
+In about us, create a hover SVG effect
+first create a big circular SVG where there is another SVG resembling the titles inside
+once hover on the SVG, it rotates to the side
+as soon as it finishes rotation, a <div> underneath becomes visible and expands quickly with the help of clipPath
+the descriptions appear with GSAP ScrambleText quickly
+

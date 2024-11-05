@@ -254,8 +254,7 @@ for(let i = 0; i < discoverbtn.length; i++){
 
     gsap.to(discoverbtn[i],{
         background: "linear-gradient(90deg, rgb(180, 0, 0), rgb(220, 0, 0) 80%)",
-        color: "white",
-        borderColor: "white",
+        boxShadow: "2px 2px 4px black",
         duration: 1,
         scrollTrigger: {
             trigger: discoverbtn[i],
