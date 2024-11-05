@@ -144,7 +144,7 @@ opendropdown.onclick = function(){
     },
     {
 
-        duration: 1,
+        duration: 0.8,
         ease: "power2.in",
         attr: {r: dropdownMaxSide * 1.3}
 
@@ -164,7 +164,7 @@ closedropdown.onclick = function(){
     },
     {
 
-        duration: 1,
+        duration: 0.8,
         ease: "power2.in",
         attr: {r: 0}
 
