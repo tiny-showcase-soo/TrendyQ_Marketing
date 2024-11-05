@@ -692,6 +692,7 @@ body{
         width: 200px;
         object-fit: cover;
         border-radius: 100%;
+        box-shadow: 0 0 20px rgb(220, 0, 0);
     }
 
     .toppickphone > img:nth-child(1){
