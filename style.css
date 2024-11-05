@@ -706,7 +706,7 @@ body{
         background-color: transparent;
         border: none;
         box-shadow: 0 0 20px 10px rgb(220, 0, 0);
-        transition: box-shadow 1s linear;
+        transition: box-shadow 1.5s ease-in-out;
     }
 
     .shopnowphone{
