@@ -91,7 +91,7 @@ body{
     border-radius: 0px 0px 11px 11px;
     width: 72.5%;
     height: 90px;
-    background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0) 70%);
+    background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgb(80, 80, 80);
 }
 
