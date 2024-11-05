@@ -30,7 +30,7 @@ missionspacing.style.height = `${navbarheight}px`
 // drop down
 
 const body = document.querySelector('body')
-const dropdownclipP = document.querySelector('#dropdownclipP > circle')
+const dropdownclipP = document.querySelector('.dropdownClip > defs > clipPath > circle')
 const dropdown = document.querySelector('.dropdown')
 const dropdownWidth = parseFloat(getComputedStyle(dropdown).width)
 const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
