@@ -29,7 +29,7 @@ const dropdownWidth = parseFloat(getComputedStyle(dropdown).width)
 const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
 
 dropdownclipP.setAttribute("cx" , `${dropdownWidth}px`)
-dropdownclipP.setAttribute("cy" , 80)
+dropdownclipP.setAttribute("cy" , 40)
 
 let dropdownMaxSide = 0
 
