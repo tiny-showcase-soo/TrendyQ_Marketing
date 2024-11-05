@@ -67,7 +67,6 @@ opendropdown.onclick = function(){
         attr: {r: dropdownMaxSide * 1.3}
 
     })
-
 }
 
 closedropdown.onclick = function(){
@@ -91,7 +90,6 @@ closedropdown.onclick = function(){
     setTimeout(function(){
         dropdown.style.display = "none"
     }, 1000)
-
 }
 
 /* Nav Bar */
@@ -107,13 +105,29 @@ window.addEventListener('scroll', function(){
 
         dropdownclipP.setAttribute("cy" , 40)
 
-        gsap.to(navbarnotop, {
+        if(laptopwidth.matches){
 
-            duration: 0.5,
-            y: -40,
-            height: 73
+            gsap.to(navbarnotop, {
 
-        })
+                duration: 0.5,
+                y: -40,
+                height: 73
+    
+            })
+
+        }
+
+        if(phonewidth.matches){
+
+            gsap.to(navbarnotop, {
+
+                duration: 0.5,
+                y: -45,
+                height: 73
+    
+            })
+
+        } 
 
         gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
 
@@ -135,13 +149,29 @@ window.addEventListener('scroll', function(){
 
         dropdownclipP.setAttribute("cy" , 80)
 
-        gsap.to(navbarnotop, {
+        if(laptopwidth.matches){
 
-            duration: 0.5,
-            y: 0,
-            height: 90
+            gsap.to(navbarnotop, {
 
-        })
+                duration: 0.5,
+                y: 0,
+                height: 90
+    
+            })
+
+        }
+
+        if(phonewidth.matches){
+
+            gsap.to(navbarnotop, {
+
+                duration: 0.5,
+                y: 0,
+                height: 90
+    
+            })
+
+        } 
 
         gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
 
