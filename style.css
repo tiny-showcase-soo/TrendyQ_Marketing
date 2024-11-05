@@ -155,10 +155,6 @@ body{
 
 @media (max-width: 600px){
 
-    .navbar > :nth-child(1){
-        height: 35px;
-    }
-
     .navbar > :nth-child(1) > a{
         font-size: 0.5rem;
     }
