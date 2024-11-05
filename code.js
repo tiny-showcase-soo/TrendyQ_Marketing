@@ -18,88 +18,6 @@ const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px
 const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
 const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
-/* Nav Bar */
-
-const topbar = document.querySelector('.navbar > :nth-child(1)')
-const topbarheight = parseFloat(getComputedStyle(topbar).height)
-const navbarnotop = document.querySelector('.navbar > :nth-child(2)')
-const navbar = document.querySelector(".navbar")
-
-window.addEventListener('scroll', function(){
-
-    if(this.window.scrollY >= 1500){
-
-        gsap.to(navbarnotop, {
-
-            duration: 0.5,
-            y: -40,
-            height: 73
-
-        })
-
-        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
-
-            scale: 0.8,
-            duration: 0.5
-
-        })
-
-        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
-
-            scale: 0.8,
-            duration: 0.5
-
-        })
-
-    }
-
-    if(this.window.scrollY <= 1500){
-
-        gsap.to(navbarnotop, {
-
-            duration: 0.5,
-            y: 0,
-            height: 90
-
-        })
-
-        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
-
-            scale: 1,
-            duration: 0.5
-
-        })
-
-        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
-
-            scale: 1,
-            duration: 0.5
-
-        })
-
-    }
-
-})
-
-gsap.to(navbar, {
-    scrollTrigger: {
-        normalizeScroll: true,
-        anticipatePin: 1,
-        trigger: navbar,
-        pin: true,
-        pinSpacing: false,
-        toggleActions: "play none none none",
-        start: "top top",
-        end: "+=5000"
-    }
-})
-
-window.addEventListener('resize', function(){
-
-    ScrollTrigger.refresh()
-
-})
-
 // Mission Spacing
 
 /*
@@ -175,6 +93,92 @@ closedropdown.onclick = function(){
     }, 1000)
 
 }
+
+/* Nav Bar */
+
+const topbar = document.querySelector('.navbar > :nth-child(1)')
+const topbarheight = parseFloat(getComputedStyle(topbar).height)
+const navbarnotop = document.querySelector('.navbar > :nth-child(2)')
+const navbar = document.querySelector(".navbar")
+
+window.addEventListener('scroll', function(){
+
+    if(this.window.scrollY >= 1500){
+
+        dropdownclipP.setAttribute("cy" , 40)
+
+        gsap.to(navbarnotop, {
+
+            duration: 0.5,
+            y: -40,
+            height: 73
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
+
+            scale: 0.8,
+            duration: 0.5
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+            scale: 0.8,
+            duration: 0.5
+
+        })
+
+    }
+
+    if(this.window.scrollY <= 1500){
+
+        dropdownclipP.setAttribute("cy" , 80)
+
+        gsap.to(navbarnotop, {
+
+            duration: 0.5,
+            y: 0,
+            height: 90
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
+
+            scale: 1,
+            duration: 0.5
+
+        })
+
+        gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+            scale: 1,
+            duration: 0.5
+
+        })
+
+    }
+
+})
+
+gsap.to(navbar, {
+    scrollTrigger: {
+        normalizeScroll: true,
+        anticipatePin: 1,
+        trigger: navbar,
+        pin: true,
+        pinSpacing: false,
+        toggleActions: "play none none none",
+        start: "top top",
+        end: "+=5000"
+    }
+})
+
+window.addEventListener('resize', function(){
+
+    ScrollTrigger.refresh()
+
+})
 
 /*
 gsap.to(dropdown, {
