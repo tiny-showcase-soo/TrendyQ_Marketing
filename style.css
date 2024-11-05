@@ -11,6 +11,11 @@ body{
     min-height: 100vh;
 }
 
+::selection{
+    background-color: rgb(255, 60, 60);
+    color: white;
+}
+
 /* navbar */
 
 .navbar{
@@ -48,11 +53,11 @@ body{
 }
 
 .navbar > :nth-child(1) > a:hover{
-    color: rgb(209, 0, 0);
+    color: rgb(220, 0, 0);
 }
 
 .navbar > :nth-child(1) > a:hover > svg{
-    fill: rgb(209, 0, 0);
+    fill: rgb(220, 0, 0);
 }
 
 .navbar > :nth-child(1) > :nth-child(1){
