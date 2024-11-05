@@ -263,7 +263,7 @@ for(let i = 0; i < discoverbtn.length; i++){
             trigger: discoverbtn[i],
             scrub: false,
             start: "top bottom",
-            end: "bottom top+=100",
+            end: "bottom top",
             toggleActions: "play reverse play reverse"
     
         }
