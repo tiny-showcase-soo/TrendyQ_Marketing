@@ -379,6 +379,7 @@ body{
     align-items: center;
     width: 100dvw;
     height: 30vh;
+    margin-bottom: 15px;
 }
 
 .topic > h2{
