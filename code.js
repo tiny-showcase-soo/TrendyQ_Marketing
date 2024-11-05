@@ -359,7 +359,7 @@ setInterval(function(){
         toppickphonespan.style.boxShadow = "0 0 20px 5px rgb(180, 0, 0)"
     }else if(TPPS == 1){
         TPPS--
-        toppickphonespan.style.boxShadow = "0 0 20px 10px rgb(220, 0, 0)"
+        toppickphonespan.style.boxShadow = "0 0 10px 10px rgb(220, 0, 0)"
     }
 
 }, 1500)
