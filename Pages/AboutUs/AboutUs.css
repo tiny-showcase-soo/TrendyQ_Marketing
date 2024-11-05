@@ -9,6 +9,11 @@ body{
     display: flex;
 }
 
+::selection{
+    background-color: rgb(180, 0, 0);
+    color: white;
+}
+
 .content{
     width: 100dvw;
     display: flex;
@@ -18,24 +23,24 @@ body{
 
 }
 
-/* navbar */
+/*navbar*/
 
 .navbar{
-
+    position: relative;
     display: flex;
     flex-direction: row;
-    align-items: center;
     justify-content: flex-end;
-    border-radius: 0px 0px 11px 11px;
-    width: 72.5%;
+    align-items: center;
+    width: 70dvw;
     height: 73px;
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgb(80, 80, 80);
-
+    border-radius: 0 0 10px 10px;
+    z-index: 10;
 }
 
 .navbar > :nth-child(1){
-    margin: 4px 2rem 4px 2rem;
+    margin: 0 30px 0 30px;
 }
 
 .navbar > :nth-child(2){
@@ -43,22 +48,16 @@ body{
 }
 
 .navbar > a{
-    color: white;
     text-decoration: none;
-    margin: 0 2rem 0 2rem;
+    font-size: 0.9em;
+    color: white;
+    margin: 0 30px 0 30px;
     transition: color 0.5s linear;
 }
 
 .navbar > a:hover{
-    color: rgb(15, 15, 15);;
+    color: rgb(25, 25, 25);
 }
 
-.navbar > :nth-child(6){
-    display: none;
-    margin-right: 2rem;
-    transition: fill 0.5s linear;
-}
 
-.navbar > :nth-child(6):hover{
-    fill: rgb(15, 15, 15);;
-}
+
