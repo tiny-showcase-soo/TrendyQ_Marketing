@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
 *{
     padding: 0;
@@ -7,7 +7,7 @@
 
 body{
     overflow-x: hidden;
-    font-family: "Akaya Telivigala", system-ui;
+    font-family: "Itim", cursive;
     min-height: 100vh;
 }
 
