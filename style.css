@@ -178,7 +178,7 @@ body{
     justify-content: center;
     width: 100dvw;
     height: 100vh;
-    z-index: 10;
+    z-index: 11;
     clip-path: url(#dropdownclipP);
 }
 

@@ -59,5 +59,99 @@ body{
     color: rgb(25, 25, 25);
 }
 
+.navbar > :nth-child(6){
+    margin: 0 20px 0 auto;
+    transition: fill 0.5s linear;
+}
 
+.navbar > :nth-child(6):hover{
+    fill: rgb(25, 25, 25);
+}
+
+@media(min-width: 1100px){
+
+    .navbar > :nth-child(6){
+        display: none;
+    }
+
+}
+
+@media(max-width: 1100px){
+
+    .navbar{
+        justify-content: center;
+        width: 100dvw;
+    }
+
+    .navbar > :nth-child(1){
+        margin: 0 auto 0 20px;
+    }
+
+    .navbar > :nth-child(2){
+        margin: 0;
+    }
+
+    .navbar > a{
+        display: none;
+    }
+
+    .navbar > :nth-child(6){
+        display: flex;
+    }
+
+}
+
+/* drop down */
+
+.dropdown{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100dvw;
+    height: 100dvh;
+    z-index: 11;
+    clip-path: url(#dropdownclipP);   
+}
+
+.dropdown > a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 2rem 0 0 0;
+    transition: color 0.5s linear;
+}
+
+.dropdown > svg{
+    transition: fill 0.5s linear;
+}
+
+.dropdown > a:hover{
+    color: rgb(25, 25, 25);
+}
+
+.dropdown > svg:hover{
+    fill: rgb(25, 25, 25);
+}
+
+@media (min-width: 600px) and (max-width: 1100px){
+    .dropdown{
+        align-items: flex-end;
+        background: linear-gradient(135deg, rgba(220, 0, 0, 0.8) 20%, rgb(180, 0, 0));
+    }
+    .dropdown > svg{
+        margin-right: 1rem;
+    }
+    .dropdown > a{
+        margin-right: 1rem;
+    }
+}
+
+@media (max-width: 600px){
+    .dropdown{
+        align-items: center;
+        background: radial-gradient(rgb(220, 0, 0), rgb(180, 0, 0));
+    }
+}
 
