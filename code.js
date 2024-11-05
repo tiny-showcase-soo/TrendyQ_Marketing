@@ -348,6 +348,12 @@ if(phonewidth.matches){
 
 }
 
+setInterval(function(){
+
+    
+
+}, 1000)
+
 /*
 
 Their Awards section goes here

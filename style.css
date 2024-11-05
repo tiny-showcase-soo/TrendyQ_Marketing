@@ -692,11 +692,21 @@ body{
         width: 200px;
         object-fit: cover;
         border-radius: 100%;
-        box-shadow: 0 0 20px rgb(220, 0, 0);
     }
 
-    .toppickphone > img:nth-child(1){
+    .toppickphone > :nth-child(1){
         z-index: 1;
+    }
+
+    .toppickphone > :nth-child(3){
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        border-radius: 100%;
+        background-color: transparent;
+        border: none;
+        box-shadow: 0 0 20px 10px rgb(220, 0, 0);
+        transition: box-shadow 1s linear;
     }
 
     .shopnowphone{
