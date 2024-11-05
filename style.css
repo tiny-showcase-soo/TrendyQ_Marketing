@@ -381,7 +381,7 @@ body{
     height: 30vh;
 }
 
-.topic > h1{
+.topic > h2{
     font-size: 1.7rem;
 }
 
@@ -393,7 +393,7 @@ body{
     .topic{
         height: 20vh;
     }
-    .topic > h1{
+    .topic > h2{
         font-size: 1.5rem;
     }
     .topic > p{
@@ -405,7 +405,7 @@ body{
     .topic{
         height: 10vh;
     }
-    .topic > h1{
+    .topic > h2{
         font-size: 1rem;
     }
     .topic > p{
@@ -570,7 +570,7 @@ body{
     height: max-content;
 }
 
-.toppick > div > :nth-child(1) > h1{
+.toppick > div > :nth-child(1) > h2{
     font-size: 1.7rem;
     margin: 5%;
 }
@@ -636,7 +636,7 @@ body{
         width: 80%;
     }
 
-    .toppick > div > :nth-child(1) > h1{
+    .toppick > div > :nth-child(1) > h2{
         font-size: 1.5rem;
     }
 
@@ -673,7 +673,7 @@ body{
         width: 100dvw;
     }
 
-    .toppicktitlephone > h1{
+    .toppicktitlephone > h2{
         font-size: 1rem;
         margin: 2rem;
     }
@@ -750,7 +750,7 @@ Their Awards section goes here
     margin: 2rem 0 2rem 0;
 }
 
-.member > div > h1{
+.member > div > h2{
     font-size: 1.5rem;
     color: white;
 }
@@ -765,7 +765,7 @@ Their Awards section goes here
 
 @media (max-width: 600px) {
 
-    .member > div > h1{
+    .member > div > h2{
         font-size: 1rem;
     }
 
@@ -797,7 +797,7 @@ Their Awards section goes here
     background: radial-gradient(rgb(220, 0, 0) 60%, rgb(180, 0, 0));
 }
 
-.exclusive > div > h1{
+.exclusive > div > h2{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -849,7 +849,7 @@ Their Awards section goes here
         width: 90%;
     }
 
-    .exclusive > div > h1{
+    .exclusive > div > h2{
         font-size: 0.8rem;
     }
 
