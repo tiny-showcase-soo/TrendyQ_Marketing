@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Itim&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Merienda:wght@300..900&display=swap');
 
 *{
     padding: 0;
@@ -7,7 +7,7 @@
 
 body{
     overflow-x: hidden;
-    font-family: "Itim", cursive;
+    font-family: "Arima", system-ui;
     min-height: 100vh;
 }
 
@@ -230,6 +230,7 @@ body{
     align-items: center;
     width: 100dvw;
     height: max-content;
+    font-family: "Merienda", cursive;
 }
 
 .mission > div{
