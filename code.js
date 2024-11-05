@@ -360,7 +360,7 @@ setInterval(function(){
         toppickphonespan.style.boxShadow = "0 0 10px 10px rgb(220, 0, 0)"
     }
 
-}, 1500)
+}, 1200)
 
 /*
 
