@@ -107,9 +107,9 @@ window.addEventListener('scroll', function(){
 
         gsap.to(navbarnotop, {
 
-            duration: 0.5,
             y: -40,
-            height: 73
+            height: 73, 
+            duration: 0.5, 
 
         })
 
@@ -135,9 +135,9 @@ window.addEventListener('scroll', function(){
 
         gsap.to(navbarnotop, {
 
-            duration: 0.5,
             y: 0,
-            height: 90
+            height: 90, 
+            duration: 0.5
 
         })
 
