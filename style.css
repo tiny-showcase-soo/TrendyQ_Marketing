@@ -9,6 +9,7 @@ body{
     overflow-x: hidden;
     font-family: "Capriola", sans-serif;
     min-height: 100vh;
+    background-color: white;
 }
 
 ::selection{
