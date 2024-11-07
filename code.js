@@ -271,8 +271,6 @@ gsap.to(discoverbtn, {
     repeat: -1,
 })
 
-
-
 // Top pick phone
 
 const toppickphonespan = document.querySelector('.toppickphone > :nth-child(3)')
