@@ -174,12 +174,6 @@ gsap.to(navbar, {
     }
 })
 
-window.addEventListener('resize', function(){
-
-    ScrollTrigger.refresh()
-
-})
-
 /*
 gsap.to(dropdown, {
     scrollTrigger: {
