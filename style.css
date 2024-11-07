@@ -93,7 +93,6 @@ body{
     height: 90px;
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgb(80, 80, 80);
-    transition: height 0.5s linear;
 }
 
 .navbar > :nth-child(2) > :nth-child(2){
