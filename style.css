@@ -17,6 +17,12 @@ body{
     color: white;
 }
 
+@media (prefers-color-scheme: dark){
+
+    
+
+}
+
 /* navbar */
 
 .navbar{
