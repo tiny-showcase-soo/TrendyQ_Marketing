@@ -107,11 +107,12 @@ window.addEventListener('scroll', function(){
 
         gsap.to(navbarnotop, {
 
-            y: -40,
-            height: 73, 
+            y: -40, 
             duration: 0.5, 
 
         })
+
+        navbarnotop.style.height = "73" 
 
         gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
 
@@ -136,10 +137,11 @@ window.addEventListener('scroll', function(){
         gsap.to(navbarnotop, {
 
             y: 0,
-            height: 90, 
             duration: 0.5
 
         })
+
+        navbarnotop.style.height = "90"
 
         gsap.to(".navbar > :nth-child(2) > :nth-child(1)" , {
 
