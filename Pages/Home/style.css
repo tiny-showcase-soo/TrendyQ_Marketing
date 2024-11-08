@@ -751,7 +751,7 @@ Their Awards section goes here
     align-items: center;
     width: 100dvw;
     height: max-content;
-    background-image: url('Images/flowerbackground.jpg');
+    background-image: url('../../Images/flowerbackground.jpg');
     background-size: cover;
 }
 
