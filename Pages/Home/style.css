@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Capriola&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Merienda:wght@300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
 
 *{
     padding: 0;
@@ -7,7 +7,7 @@
 
 body{
     overflow-x: hidden;
-    font-family: "Capriola", sans-serif;
+    font-family: "Roboto Condensed", sans-serif;
     min-height: 100vh;
     background-color: white;
 }
@@ -232,7 +232,7 @@ body{
     align-items: center;
     width: 100dvw;
     height: max-content;
-    font-family: "Merienda", cursive;
+    font-family: "Roboto Slab", serif;
 }
 
 .mission > div{
@@ -386,10 +386,11 @@ body{
 
 .topic > h2{
     font-size: 1.7rem;
+    margin-bottom: 20px;
 }
 
 .topic > p{
-    font-size: 1.3rem;
+    font-size: 0.95rem;
 }
 
 @media (min-width: 600px) and (max-width: 1100px){
