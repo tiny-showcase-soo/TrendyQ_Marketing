@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Neonderthaw&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
 
 *{
     padding: 0;
@@ -232,7 +232,7 @@ body{
     align-items: center;
     width: 100dvw;
     height: max-content;
-    font-family: "Roboto Slab", serif;
+    font-family: "Neonderthaw", cursive;
 }
 
 .mission > div{
@@ -386,7 +386,6 @@ body{
 
 .topic > h2{
     font-size: 1.7rem;
-    margin-bottom: 20px;
 }
 
 .topic > p{
