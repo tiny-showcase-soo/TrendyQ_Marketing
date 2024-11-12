@@ -141,7 +141,27 @@ gsap.from(missionh2split.chars, {
     },
 
     stagger: {
-        each: 0.15,
+        each: 0.1,
+        from: 0,
+    }
+
+})
+
+gsap.from(missionpsplit.chars, {
+
+    opacity: 0.2,
+
+    scrollTrigger: {
+
+        trigger: mission,
+        start: "top center",
+        end: "center top",
+        scrub: true,
+
+    },
+
+    stagger: {
+        each: 0.1,
         from: 0,
     }
 
