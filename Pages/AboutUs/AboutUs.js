@@ -284,7 +284,7 @@ if (phonewidth.matches){
 
     mission.insertAdjacentHTML("beforeend", `
     
-        <svg width="400" height="650" version="1.1" viewBox="0 0 105.83 171.98" xmlns="http://www.w3.org/2000/svg">
+        <svg version="1.1" viewBox="0 0 105.83 171.98" xmlns="http://www.w3.org/2000/svg">
         <defs>
             <radialGradient id="missionsquaresvgcolor" cx="132.29" cy="85.99" r="144.5" gradientTransform="matrix(.38943 0 0 .61888 1.3975 32.77)" gradientUnits="userSpaceOnUse">
                 <stop stop-color="#dc0000" offset="0"/>
