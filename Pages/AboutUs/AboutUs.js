@@ -195,7 +195,11 @@ if (laptopwidth.matches){
 
 }
 
-if (phoneandtabletwidth.matches){
+if (tabletwidth){
+    
+}
+
+if (phonewidth.matches){
 
     mission.insertAdjacentHTML("beforeend", `
     
