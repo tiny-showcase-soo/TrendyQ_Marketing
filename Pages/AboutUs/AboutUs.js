@@ -142,6 +142,7 @@ gsap.from(missionh2split.chars, {
 
     stagger: {
         from: 0,
+        each: 1
     }
 
 })
@@ -161,6 +162,7 @@ gsap.from(missionpsplit.chars, {
 
     stagger: {
         from: 0,
+        each: 1
     }
 
 })
