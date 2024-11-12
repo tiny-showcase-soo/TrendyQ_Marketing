@@ -106,7 +106,7 @@ const missionheight = parseFloat(getComputedStyle(mission).height)
 const missionh2 = document.querySelector('.mission > h2')
 const missionp = document.querySelector('.mission > p')
 
-// Building Slides
+// Building Slides Animation
 
 gsap.to(title, {
 
@@ -134,8 +134,8 @@ gsap.from(missionh2split.chars, {
     scrollTrigger: {
 
         trigger: mission,
-        start: "top-=500 center",
-        end: "center top",
+        start: "top bottom-=420",
+        end: "center center",
         scrub: true,
 
     },
@@ -154,8 +154,8 @@ gsap.from(missionpsplit.chars, {
     scrollTrigger: {
 
         trigger: mission,
-        start: "top center",
-        end: "center top",
+        start: "top bottom-=420",
+        end: "center center",
         scrub: true,
 
     },
@@ -166,3 +166,11 @@ gsap.from(missionpsplit.chars, {
     }
 
 })
+
+// Generate SVG Based On Screen
+
+if (laptopwidth.matches){
+
+    
+
+}
