@@ -106,12 +106,11 @@ const missionheight = parseFloat(getComputedStyle(mission).height)
 
 gsap.to(title, {
 
-    height: 0,
-
     scrollTrigger: {
         trigger: title,
-        start: "bottom bottom",
+        start: "bottom-=20 bottom",
         end: `bottom+=${missionheight} bottom`,
+        pin: true,
         scrub: true,
         markers: true
     }
