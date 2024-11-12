@@ -127,6 +127,8 @@ gsap.to(title, {
 
 let missionh2split = new SplitText(missionh2, {type: "chars"})
 let missionpsplit = new SplitText(missionp, {type: "chars"})
+let visionh2split = new SplitText(visionh2, {type: "chars"})
+let visionpsplit = new SplitText(visionp, {type: "chars"})
 
 // Creating Chars Color and Opacity Animation
 
@@ -157,6 +159,46 @@ gsap.from(missionpsplit.chars, {
     scrollTrigger: {
 
         trigger: mission,
+        start: "top bottom-=420",
+        end: "center center",
+        scrub: true,
+
+    },
+
+    stagger: {
+        from: 0,
+        each: 0.3
+    }
+
+})
+
+gsap.from(visionh2split.chars, {
+
+    opacity: 0.2,
+
+    scrollTrigger: {
+
+        trigger: vision,
+        start: "top bottom-=420",
+        end: "center center",
+        scrub: true,
+
+    },
+
+    stagger: {
+        from: 0,
+        each: 0.3
+    }
+
+})
+
+gsap.from(visionpsplit.chars, {
+
+    opacity: 0.2,
+
+    scrollTrigger: {
+
+        trigger: vision,
         start: "top bottom-=420",
         end: "center center",
         scrub: true,
