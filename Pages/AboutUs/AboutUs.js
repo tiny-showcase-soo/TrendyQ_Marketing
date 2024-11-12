@@ -96,3 +96,7 @@ gsap.to(navbar, {
         end: "+=5000"
     }
 })
+
+// Slide
+
+
