@@ -172,11 +172,12 @@ body{
 /* mission */
 
 .mission{
+    position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    width: max-content;
+    width: 100vw;
     overflow: hidden;
 }
 
