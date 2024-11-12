@@ -99,4 +99,21 @@ gsap.to(navbar, {
 
 // Slide
 
+const slide = document.querySelector('.slide')
+const title = document.querySelector('.title')
+const mission = document.querySelector('.mission')
+const missionheight = parseFloat(getComputedStyle(mission).height)
 
+gsap.to(title, {
+
+    height: 0,
+
+    scrollTrigger: {
+        trigger: title,
+        start: "bottom bottom",
+        end: `bottom+=${missionheight} bottom`,
+        scrub: true,
+        markers: true
+    }
+
+})
