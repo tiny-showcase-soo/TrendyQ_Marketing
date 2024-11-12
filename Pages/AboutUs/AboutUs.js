@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText)
 
 /* Scroll Smooth */
 
@@ -103,6 +103,8 @@ const slide = document.querySelector('.slide')
 const title = document.querySelector('.title')
 const mission = document.querySelector('.mission')
 const missionheight = parseFloat(getComputedStyle(mission).height)
+const missionh2 = document.querySelector('.mission > h2')
+const missionp = document.querySelector('.mission > p')
 
 gsap.to(title, {
 
