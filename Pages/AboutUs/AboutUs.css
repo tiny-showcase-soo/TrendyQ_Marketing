@@ -202,18 +202,19 @@ p{
     width: 100vw;
     overflow: hidden;
     color: white;
+    z-index: 1;
 }
 
 .mission > h2{
     position: relative;
     margin: 20px;
-    z-index: 5;
+    z-index: 1;
 }
 
 .mission > p{
     position: relative;
     width: 70vw;
-    z-index: 5;
+    z-index: 1;
 }
 
 .mission > svg{
