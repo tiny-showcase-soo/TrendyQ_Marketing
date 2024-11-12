@@ -141,7 +141,6 @@ gsap.from(missionh2split.chars, {
     },
 
     stagger: {
-        each: 0.1,
         from: 0,
     }
 
@@ -161,7 +160,6 @@ gsap.from(missionpsplit.chars, {
     },
 
     stagger: {
-        each: 0.1,
         from: 0,
     }
 
@@ -199,24 +197,24 @@ if (phoneandtabletwidth.matches){
 
     mission.insertAdjacentHTML("beforeend", `
     
-        <svg width="500" height="650" version="1.1" viewBox="0 0 132.29 171.98" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-                <radialGradient id="missionsquaresvgcolor" cx="132.29" cy="85.99" r="144.5" gradientTransform="matrix(.4707 0 0 .61888 3.8749 32.77)" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#dc0000" offset="0"/>
-                    <stop stop-color="#b40000" offset="1"/>
-                </radialGradient>
-                <linearGradient id="missioncirclesvgcolor" x1="2.6685" x2="78.988" y1=".5337" y2="75.785" gradientTransform="matrix(.6308 0 0 .6308 -15.956 -14.022)" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#fd0900" stop-opacity="0" offset="0"/>
-                    <stop stop-color="#060606" offset=".7"/>
-                </linearGradient>
-                <linearGradient id="missionpathsvgcolor" x1="209.32" x2="306.72" y1="109.3" y2="198.97" gradientTransform="matrix(.54641 0 0 .54641 -19.026 80.948)" gradientUnits="userSpaceOnUse">
-                    <stop offset="0"/>
-                    <stop stop-color="#ff0100" stop-opacity="0" offset="1"/>
-                </linearGradient>
-            </defs>
-                <rect x="-1.8709" y="-3.4395" width="136.03" height="178.86" fill="url(#missionsquaresvgcolor)" stroke="#0ff" stroke-linecap="round" stroke-width=".005"/>
-                <circle cx=".20481" cy=".2704" r="35.097" fill="url(#missioncirclesvgcolor)"/>
-                <path d="m86.552 181.78c-2.6795-3.437-23.845 5.4658-23.572-2.0298 0.27266-7.4956 15.725-17.125 21.749-19.439 6.0242-2.314 16.143-2.8326 20.155-4.8794 12.082-6.1624-3.0264-13.067 8.2246-27.766 11.251-14.699 20.113-12.959 25.393-13.746 5.28-0.78629-5.5056 17.307-0.76049 23.665 4.7453 6.3581 11.9 16.983 12.492 25.537 0.59176 8.5541 2.0914 14.927-3.019 21.434-5.1104 6.5067-14.289 8.2339-24.605 9.5398s-28.809-4.8687-34.263-8.7453 0.88601-0.13364-1.7935-3.5706z" fill="url(#missionpathsvgcolor)" stroke-linecap="round" stroke-width=".26458"/>
+        <svg width="400" height="650" version="1.1" viewBox="0 0 105.83 171.98" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <radialGradient id="missionsquaresvgcolor" cx="132.29" cy="85.99" r="144.5" gradientTransform="matrix(.38943 0 0 .61888 1.3975 32.77)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#dc0000" offset="0"/>
+                <stop stop-color="#b40000" offset="1"/>
+            </radialGradient>
+            <linearGradient id="missioncirclesvgcolor" x1="2.6685" x2="78.988" y1=".5337" y2="75.785" gradientTransform="matrix(.6308 0 0 .6308 -16.265 -3.5146)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fd0900" stop-opacity="0" offset="0"/>
+                <stop stop-color="#060606" offset=".7"/>
+            </linearGradient>
+            <linearGradient id="missionpathsvgcolor" x1="209.32" x2="306.72" y1="109.3" y2="198.97" gradientTransform="matrix(.54641 0 0 .54641 -38.804 80.948)" gradientUnits="userSpaceOnUse">
+                <stop offset="0"/>
+                <stop stop-color="#ff0100" stop-opacity="0" offset="1"/>
+            </linearGradient>
+        </defs>
+            <rect x="-3.3563" y="-3.4395" width="112.54" height="178.86" fill="url(#missionsquaresvgcolor)" stroke="#0ff" stroke-linecap="round" stroke-width=".005"/>
+            <circle cx="-.10423" cy="10.778" r="35.097" fill="url(#missioncirclesvgcolor)"/>
+            <path d="m66.773 181.78c-2.6795-3.437-23.845 5.4658-23.572-2.0298 0.27266-7.4956 15.725-17.125 21.749-19.439 6.0242-2.314 16.143-2.8326 20.155-4.8794 12.082-6.1624-3.0264-13.067 8.2246-27.766 11.251-14.699 20.113-12.959 25.393-13.746 5.28-0.78629-5.5056 17.307-0.76049 23.665 4.7453 6.3581 11.9 16.983 12.492 25.537 0.59176 8.5541 2.0914 14.927-3.019 21.434-5.1104 6.5067-14.289 8.2339-24.605 9.5398s-28.809-4.8687-34.263-8.7453 0.88601-0.13364-1.7935-3.5706z" fill="url(#missionpathsvgcolor)" stroke-linecap="round" stroke-width=".26458"/>
         </svg>
 
     `
