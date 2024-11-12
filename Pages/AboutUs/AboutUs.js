@@ -97,7 +97,7 @@ gsap.to(navbar, {
     }
 })
 
-// Slide
+// Defining for Slide
 
 const slide = document.querySelector('.slide')
 const title = document.querySelector('.title')
@@ -105,6 +105,8 @@ const mission = document.querySelector('.mission')
 const missionheight = parseFloat(getComputedStyle(mission).height)
 const missionh2 = document.querySelector('.mission > h2')
 const missionp = document.querySelector('.mission > p')
+
+// Building Slides
 
 gsap.to(title, {
 
@@ -114,7 +116,33 @@ gsap.to(title, {
         end: `bottom+=${missionheight} bottom`,
         pin: true,
         scrub: true,
-        markers: true
+    }
+
+})
+
+// Split All Slides' Texts
+
+let missionh2split = new SplitText(missionh2, {type: "chars"})
+let missionpsplit = new SplitText(missionp, {type: "chars"})
+
+// Creating Chars Color and Opacity Animation
+
+gsap.from(missionh2split.chars, {
+
+    opacity: 0.2,
+
+    scrollTrigger: {
+
+        trigger: mission,
+        start: "top-=500 center",
+        end: "center top",
+        scrub: true,
+
+    },
+
+    stagger: {
+        each: 0.15,
+        from: 0,
     }
 
 })
