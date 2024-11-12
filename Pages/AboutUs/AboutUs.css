@@ -233,5 +233,47 @@ p{
 
 }
 
+/* mission */
+
+.vision{
+    position: relative;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    color: white;
+    z-index: 2;
+}
+
+.vision > h2{
+    position: relative;
+    margin: 20px;
+    z-index: 2;
+}
+
+.vision > p{
+    position: relative;
+    width: 70vw;
+    z-index: 2;
+}
+
+.vision > svg{
+    position: absolute;
+    object-fit: cover;
+    width: 100vw;
+    z-index: 1;
+}
+
+@media (max-width: 1100px){
+
+    .vision > svg{
+        width: auto;
+        height: 100vh;
+    }
+
+}
 
 
