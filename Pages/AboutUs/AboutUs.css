@@ -155,3 +155,15 @@ body{
     }
 }
 
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height: 450px;
+}
+
+.title > svg{
+    position: absolute;
+}
+

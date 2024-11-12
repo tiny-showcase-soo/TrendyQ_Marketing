@@ -21,6 +21,7 @@ const laptopwidth = window.matchMedia('(min-width: 1100px)')
 /* nav bar & drop down */
 
 const body = document.querySelector('body')
+const navbar = document.querySelector('.navbar')
 const openmenu = document.querySelector('.navbar > :nth-child(6)')
 const dropdownclipP = document.querySelector('#dropdownclipP > circle')
 const dropdown = document.querySelector('.dropdown')
@@ -82,3 +83,16 @@ closemenu.onclick = function(){
         dropdown.style.display = "none"
     }, 1000)
 }
+
+gsap.to(navbar, {
+    scrollTrigger: {
+        normalizeScroll: true,
+        anticipatePin: 1,
+        trigger: navbar,
+        pin: true,
+        pinSpacing: false,
+        toggleActions: "play none none none",
+        start: "top top",
+        end: "+=5000"
+    }
+})
