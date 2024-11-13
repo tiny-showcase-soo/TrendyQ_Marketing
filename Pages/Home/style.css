@@ -27,6 +27,14 @@ body{
 
 }
 
+@media(max-width: 1100px){
+
+    .pagesidedesign{
+        display: none;
+    }
+
+}
+
 /* navbar */
 
 .navbar{
