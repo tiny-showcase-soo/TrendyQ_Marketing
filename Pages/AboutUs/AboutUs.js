@@ -364,4 +364,12 @@ if (phonewidth.matches){
 
 //Slide SVG Animation
 
+gsap.to(".vision > svg > g > :nth-child(3)", {
 
+    duration: 10,
+    transformOrigin: "center",
+    rotate: 360,
+    ease: "none",
+    repeat: -1,
+
+})
