@@ -106,6 +106,7 @@ const missionheight = parseFloat(getComputedStyle(mission).height)
 const missionh2 = document.querySelector('.mission > h2')
 const missionp = document.querySelector('.mission > p')
 const vision = document.querySelector('.vision')
+const visionheight = parseFloat(getComputedStyle(vision).height)
 const visionh2 = document.querySelector('.vision > h2')
 const visionp = document.querySelector('.vision > p')
 
@@ -117,6 +118,18 @@ gsap.to(title, {
         trigger: title,
         start: "bottom-=20 bottom",
         end: `bottom+=${missionheight} bottom`,
+        pin: true,
+        scrub: true,
+    }
+
+})
+
+gsap.to(mission, {
+
+    scrollTrigger: {
+        trigger: mission,
+        start: "bottom bottom",
+        end: `bottom+=${visionheight} bottom`,
         pin: true,
         scrub: true,
     }
