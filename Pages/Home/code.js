@@ -1,5 +1,12 @@
 gsap.registerPlugin(ScrollTrigger , ScrollSmoother)
 
+/* Standard match media */
+
+const phonewidth = window.matchMedia('(max-width: 600px)')
+const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
+const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
+const laptopwidth = window.matchMedia('(min-width: 1100px)')
+
 /* Scroll Smooth */
 
 const smoothscroll = ScrollSmoother.create({
@@ -11,12 +18,11 @@ const smoothscroll = ScrollSmoother.create({
     smooth: 1,
 })
 
-/* Standard match media */
+if(phoneandtabletwidth.matches){
 
-const phonewidth = window.matchMedia('(max-width: 600px)')
-const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
-const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
-const laptopwidth = window.matchMedia('(min-width: 1100px)')
+    smoothscroll.kill()
+
+}
 
 // Mission Spacing
 
@@ -51,7 +57,6 @@ if(dropdownHeight > dropdownWidth){
 opendropdown.onclick = function(){
     dropdown.style.top = `${window.pageYOffset}px`
     dropdown.style.display = "flex"
-    smoothscroll.paused(true)
     body.style.overflowY = "hidden"
 
     gsap.fromTo(dropdownclipP, {
@@ -71,7 +76,6 @@ opendropdown.onclick = function(){
 
 closedropdown.onclick = function(){
     body.style.overflowY = "auto"
-    smoothscroll.paused(false)
 
     gsap.fromTo(dropdownclipP, {
 
@@ -161,18 +165,26 @@ window.addEventListener('scroll', function(){
 
 })
 
-gsap.to(navbar, {
-    scrollTrigger: {
-        normalizeScroll: true,
-        anticipatePin: 1,
-        trigger: navbar,
-        pin: true,
-        pinSpacing: false,
-        toggleActions: "play none none none",
-        start: "top top",
-        end: "+=5000"
-    }
-})
+if(laptopwidth.matches){
+
+    gsap.to(navbar, {
+        scrollTrigger: {
+            normalizeScroll: true,
+            anticipatePin: 1,
+            trigger: navbar,
+            pin: true,
+            pinSpacing: false,
+            toggleActions: "play none none none",
+            start: "top top",
+            end: "+=5000"
+        }
+    })
+
+}else if(phoneandtabletwidth.matches){
+
+    ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+
+}
 
 /*
 gsap.to(dropdown, {
