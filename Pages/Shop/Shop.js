@@ -4,13 +4,12 @@ gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 const laptopwidth = gsap.matchMedia()
 
 laptopwidth.add('(min-width: 1100px)', function(){
-    const smoothscroll = ScrollSmoother.create({
+    let smoothscroll = ScrollSmoother.create({
         smooth: 1.5,
         wrapper: ".wrap",
         content: ".content",
         ignoreMobileResize: false,
-        smoothTouch: 0.5,
-        smooth: 1,
+        smoothTouch: 0,
     })
 })
 
