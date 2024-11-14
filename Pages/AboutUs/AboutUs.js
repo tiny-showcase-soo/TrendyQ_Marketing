@@ -100,6 +100,7 @@ let navbarscroll = ScrollTrigger.create({
 
 const slide = document.querySelector('.slide')
 const title = document.querySelector('.title')
+const titleheight = parseFloat(getComputedStyle(title).height)
 const mission = document.querySelector('.mission')
 const missionheight = parseFloat(getComputedStyle(mission).height)
 const missionh2 = document.querySelector('.mission > h2')
@@ -111,7 +112,7 @@ const visionp = document.querySelector('.vision > p')
 
 // Title Slide Position
 
-title.style.top = `-${navbarheight}px`
+title.style.height = `${titleheight - navbarheight}px`
 
 // Building Slides Animation
 
