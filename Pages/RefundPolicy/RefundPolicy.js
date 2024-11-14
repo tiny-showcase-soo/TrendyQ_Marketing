@@ -6,8 +6,7 @@ let smoothscroll = ScrollSmoother.create({
     smooth: 1.5,
     wrapper: ".wrap",
     content: ".content",
-    ignoreMobileResize: false,
-    smoothTouch: 0,
+    smoothTouch: 0.01,
 })
 
 /* nav bar */

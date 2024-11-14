@@ -8,8 +8,7 @@ laptopwidth.add('(min-width: 1100px)', function(){
         smooth: 1.5,
         wrapper: ".wrap",
         content: ".content",
-        ignoreMobileResize: false,
-        smoothTouch: 0,
+        smoothTouch: 0.01,
     })
 })
 
