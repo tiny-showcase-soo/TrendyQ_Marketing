@@ -95,7 +95,7 @@ p{
 
     .navbar{
         justify-content: center;
-        width: 100vw;
+        width: 100dvw;
     }
 
     .navbar > :nth-child(1){
@@ -173,7 +173,7 @@ p{
 /* slide */
 
 .slide{
-    width: 100dvw;
+    width: 100vw;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
