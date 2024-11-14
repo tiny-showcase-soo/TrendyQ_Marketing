@@ -9,20 +9,20 @@ const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
 /* Scroll Smooth */
 
-let smoothscroll
-
-if(laptopwidth.matches){
-
-    smoothscroll = ScrollSmoother.create({
+let smoothscroll = ScrollSmoother.create({
         smooth: 1.5,
         wrapper: ".wrap",
         content: ".content",
         ignoreMobileResize: false,
         smoothTouch: 0.5,
         smooth: 1,
-    })
+})
 
-}
+if(phoneandtabletwidth.matches){
+
+    smoothscroll.kill()
+
+} 
 
 // Mission Spacing
 
@@ -165,11 +165,7 @@ window.addEventListener('scroll', function(){
 
 })
 
-let navbarscroll 
-
-if(laptopwidth.matches){
-
-    navbarscroll = ScrollTrigger.create({
+let navbarscroll = ScrollTrigger.create({
         normalizeScroll: true,
         anticipatePin: 1,
         trigger: navbar,
@@ -178,7 +174,11 @@ if(laptopwidth.matches){
         toggleActions: "play none none none",
         start: "top top",
         end: "+=5000"
-    })
+})
+
+if(phoneandtabletwidth){
+
+    navbarscroll.kill()
 
 }
 
