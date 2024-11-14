@@ -185,7 +185,7 @@ gsap.from(missionpsplit.words, {
 
 gsap.set(visionh2split.words, {
 
-    backgroundColor: "rgba(255, 255, 255, 1)"
+    backgroundColor: "rgba(255, 255, 255, 0.8)"
 
 })
 
@@ -212,7 +212,7 @@ gsap.from(visionh2split.words, {
 
 gsap.set(visionpsplit.words, {
 
-    backgroundColor: "rgba(255, 255, 255, 1)"
+    backgroundColor: "rgba(255, 255, 255, 0.8)"
 
 })
 
