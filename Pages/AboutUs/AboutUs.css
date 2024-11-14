@@ -95,7 +95,7 @@ p{
 
     .navbar{
         justify-content: center;
-        width: 100dvw;
+        width: 100vw;
     }
 
     .navbar > :nth-child(1){
