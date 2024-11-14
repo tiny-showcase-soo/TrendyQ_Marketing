@@ -183,8 +183,15 @@ gsap.from(missionpsplit.words, {
 
 })
 
+gsap.set(visionh2split.words, {
+
+    backgroundColor: "rgba(255, 255, 255, 1)"
+
+})
+
 gsap.from(visionh2split.words, {
 
+    backgroundColor: "rgba(255, 255, 255, 0)",
     opacity: 0.2,
 
     scrollTrigger: {
@@ -203,8 +210,15 @@ gsap.from(visionh2split.words, {
 
 })
 
+gsap.set(visionpsplit.words, {
+
+    backgroundColor: "rgba(255, 255, 255, 1)"
+
+})
+
 gsap.from(visionpsplit.words, {
 
+    backgroundColor: "rgba(255, 255, 255, 0)",
     opacity: 0.2,
 
     scrollTrigger: {
