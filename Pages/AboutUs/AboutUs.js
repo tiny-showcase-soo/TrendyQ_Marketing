@@ -112,7 +112,7 @@ const visionp = document.querySelector('.vision > p')
 
 // Title Slide Position
 
-title.style.height = `${titleheight - navbarheight}px`
+title.style.top = `-${navbarheight}px`
 
 // Building Slides Animation
 
