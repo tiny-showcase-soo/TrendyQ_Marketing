@@ -188,8 +188,8 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 450px;
-    height: 100vh;
+    width: 100dvw;
+    height: 100dvh;
 }
 
 .title > svg{
