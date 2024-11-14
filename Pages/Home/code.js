@@ -14,7 +14,7 @@ let smoothscroll = ScrollSmoother.create({
         wrapper: ".wrap",
         content: ".content",
         ignoreMobileResize: false,
-        smoothTouch: 0,
+        smoothTouch: 0.1,
 })
 
 // Mission Spacing
