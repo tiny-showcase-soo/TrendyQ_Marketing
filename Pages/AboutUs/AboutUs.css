@@ -173,7 +173,7 @@ p{
 /* slide */
 
 .slide{
-    width: 100vw;
+    width: 100dvw;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -194,6 +194,14 @@ p{
 
 .title > svg{
     position: absolute;
+}
+
+@media (max-width: 1100px) {
+
+    .title{
+        top: calc(-1 * var(--navbar-height));
+    }
+
 }
 
 /* mission */
