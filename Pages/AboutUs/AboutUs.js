@@ -110,10 +110,6 @@ const visionheight = parseFloat(getComputedStyle(vision).height)
 const visionh2 = document.querySelector('.vision > h2')
 const visionp = document.querySelector('.vision > p')
 
-// Title Slide Position
-
-title.style.top = `-${navbarheight}px`
-
 // Building Slides Animation
 
 gsap.to(title, {

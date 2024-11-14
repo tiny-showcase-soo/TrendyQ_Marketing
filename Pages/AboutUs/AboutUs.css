@@ -14,6 +14,10 @@ body{
     color: white;
 }
 
+:root{
+    --navbar-height: 73px;
+}
+
 .content{
     width: 100dvw;
     display: flex;
@@ -43,7 +47,7 @@ p{
     justify-content: flex-end;
     align-items: center;
     width: 70dvw;
-    height: 73px;
+    height: var(--navbar-height);
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgb(80, 80, 80);
     border-radius: 0 0 10px 10px;
@@ -92,7 +96,6 @@ p{
     .navbar{
         justify-content: center;
         width: 100dvw;
-        height: 73px;
     }
 
     .navbar > :nth-child(1){
@@ -180,6 +183,7 @@ p{
 /* title */
 
 .title{
+    top: calc(-1 * var(--navbar-height));
     position: relative;
     display: flex;
     justify-content: center;
