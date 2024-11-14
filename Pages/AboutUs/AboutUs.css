@@ -179,11 +179,12 @@ p{
 /* title */
 
 .title{
+    position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
     width: 450px;
-    height: 91vh;
+    height: 100vh;
 }
 
 .title > svg{

@@ -22,6 +22,7 @@ const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
 const body = document.querySelector('body')
 const navbar = document.querySelector('.navbar')
+const navbarheight = parseFloat(getComputedStyle(navbar).height)
 const openmenu = document.querySelector('.navbar > :nth-child(6)')
 const dropdownclipP = document.querySelector('#dropdownclipP > circle')
 const dropdown = document.querySelector('.dropdown')
@@ -110,13 +111,17 @@ const visionheight = parseFloat(getComputedStyle(vision).height)
 const visionh2 = document.querySelector('.vision > h2')
 const visionp = document.querySelector('.vision > p')
 
+// Title Slide Position
+
+title.style.top = `-${navbarheight}px`
+
 // Building Slides Animation
 
 gsap.to(title, {
 
     scrollTrigger: {
         trigger: title,
-        start: "bottom-=20 bottom",
+        start: "bottom bottom",
         end: `bottom+=${missionheight} bottom`,
         pin: true,
         scrub: true,
