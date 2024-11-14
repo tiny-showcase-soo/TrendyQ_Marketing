@@ -2,7 +2,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText)
 
 /* Scroll Smooth */
 
-const smoothscroll = ScrollSmoother.create({
+let smoothscroll = ScrollSmoother.create({
     smooth: 1.5,
     wrapper: ".wrap",
     content: ".content",
@@ -85,8 +85,7 @@ closemenu.onclick = function(){
     }, 1000)
 }
 
-gsap.to(navbar, {
-    scrollTrigger: {
+let navbarscroll = ScrollTrigger.create({
         normalizeScroll: true,
         anticipatePin: 1,
         trigger: navbar,
@@ -95,7 +94,6 @@ gsap.to(navbar, {
         toggleActions: "play none none none",
         start: "top top",
         end: "+=5000"
-    }
 })
 
 // Defining for Slide
