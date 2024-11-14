@@ -165,24 +165,20 @@ window.addEventListener('scroll', function(){
 
 })
 
-if(laptopwidth.matches){
+let navbarscroll = ScrollTrigger.create({
+    normalizeScroll: true,
+    anticipatePin: 1,
+    trigger: navbar,
+    pin: true,
+    pinSpacing: false,
+    toggleActions: "play none none none",
+    start: "top top",
+    end: "+=5000"
+})
 
-    gsap.to(navbar, {
-        scrollTrigger: {
-            normalizeScroll: true,
-            anticipatePin: 1,
-            trigger: navbar,
-            pin: true,
-            pinSpacing: false,
-            toggleActions: "play none none none",
-            start: "top top",
-            end: "+=5000"
-        }
-    })
+if(phoneandtabletwidth.matches){
 
-}else if(phoneandtabletwidth.matches){
-
-    ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+    navbarscroll.kill()
 
 }
 
