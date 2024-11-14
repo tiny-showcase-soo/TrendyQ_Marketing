@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="1e3" height="650" version="1.1" viewBox="0 0 264.58 171.98" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="linearGradient9" x1="209.32" x2="306.72" y1="109.3" y2="198.97" gradientUnits="userSpaceOnUse">
+   <stop offset="0"/>
+   <stop stop-color="#ff0100" stop-opacity="0" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path d="m193.22 184.54c-2.4519-3.145-43.639 10.003-43.14-3.7148s20.743 4.5089 31.768 0.27393-5.6548-47.774 19.271-74.138 65.776-12.226 73.461-19.911c7.6845-7.6845 6.6636-33.751 13.713-26.701s-10.076 31.673-1.3918 43.309 21.778 31.081 22.861 46.736 3.8275 27.318-5.5251 39.226-26.15 15.069-45.031 17.459-52.724-8.9103-62.705-16.005-0.83045-3.3896-3.2824-6.5347 2.4532 3.1454 1e-3 3e-4z" fill="url(#linearGradient9)" stroke-linecap="round" stroke-width=".26458"/>
+</svg>

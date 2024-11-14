@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText)
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin)
 
 /* Scroll Smooth */
 
@@ -364,6 +364,25 @@ if (phonewidth.matches){
 
 //Slide SVG Animation
 
+gsap.to(".mission > svg > circle", {
+
+    duration: 3,
+    scale: 1.04,
+    yoyo: true,
+    ease: "linear",
+    repeat: -1
+
+})
+
+gsap.to(".mission > svg > path", {
+
+    duration: 2,
+    yoyo: true,
+    ease: "back.inOut",
+    repeat: -1,
+    morphSVG: "m193.22 184.54c-2.4519-3.145-43.639 10.003-43.14-3.7148s20.743 4.5089 31.768 0.27393-5.6548-47.774 19.271-74.138 65.776-12.226 73.461-19.911c7.6845-7.6845 6.6636-33.751 13.713-26.701s-10.076 31.673-1.3918 43.309 21.778 31.081 22.861 46.736 3.8275 27.318-5.5251 39.226-26.15 15.069-45.031 17.459-52.724-8.9103-62.705-16.005-0.83045-3.3896-3.2824-6.5347 2.4532 3.1454 1e-3 3e-4z"
+})
+
 gsap.to(".vision > svg > g > :nth-child(3)", {
 
     duration: 10,
@@ -373,3 +392,4 @@ gsap.to(".vision > svg > g > :nth-child(3)", {
     repeat: -1,
 
 })
+
