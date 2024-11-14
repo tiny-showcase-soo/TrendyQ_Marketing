@@ -20,7 +20,6 @@ body{
 @media(min-width: 1100px){
 
     .pagesidedesign{
-        display: none; /*temporary*/
         position: absolute;
         width: 100dvw;
         z-index: -1;
