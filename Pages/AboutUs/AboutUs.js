@@ -138,14 +138,14 @@ gsap.to(mission, {
 
 // Split All Slides' Texts
 
-let missionh2split = new SplitText(missionh2, {type: "chars"})
-let missionpsplit = new SplitText(missionp, {type: "chars"})
-let visionh2split = new SplitText(visionh2, {type: "chars"})
-let visionpsplit = new SplitText(visionp, {type: "chars"})
+let missionh2split = new SplitText(missionh2, {type: "words"})
+let missionpsplit = new SplitText(missionp, {type: "words"})
+let visionh2split = new SplitText(visionh2, {type: "words"})
+let visionpsplit = new SplitText(visionp, {type: "words"})
 
 // Creating Chars Color and Opacity Animation
 
-gsap.from(missionh2split.chars, {
+gsap.from(missionh2split.words, {
 
     opacity: 0.2,
 
@@ -165,7 +165,7 @@ gsap.from(missionh2split.chars, {
 
 })
 
-gsap.from(missionpsplit.chars, {
+gsap.from(missionpsplit.words, {
 
     opacity: 0.2,
 
@@ -185,7 +185,7 @@ gsap.from(missionpsplit.chars, {
 
 })
 
-gsap.from(visionh2split.chars, {
+gsap.from(visionh2split.words, {
 
     opacity: 0.2,
 
@@ -205,7 +205,7 @@ gsap.from(visionh2split.chars, {
 
 })
 
-gsap.from(visionpsplit.chars, {
+gsap.from(visionpsplit.words, {
 
     opacity: 0.2,
 

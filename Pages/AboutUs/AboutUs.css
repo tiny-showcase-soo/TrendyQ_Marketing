@@ -212,8 +212,8 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    width: 100vw;
+    height: 100dvh;
+    width: 100dvw;
     overflow: hidden;
     color: white;
     z-index: 1;
@@ -227,18 +227,22 @@ p{
 
 .mission > p{
     position: relative;
-    width: 70vw;
+    width: 70dvw;
     z-index: 1;
 }
 
 .mission > svg{
     position: absolute;
     object-fit: cover;
-    width: 100vw;
+    width: 100dvw;
     z-index: 0;
 }
 
 @media (max-width: 1100px){
+
+    .mission > p {
+        width: 80dvw;
+    }
 
     .mission > svg{
         width: auto;
@@ -255,8 +259,8 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    width: 100vw;
+    height: 100dvh;
+    width: 100dvw;
     overflow: hidden;
     color: white;
     z-index: 2;
@@ -270,22 +274,26 @@ p{
 
 .vision > p{
     position: relative;
-    width: 70vw;
+    width: 70dvw;
     z-index: 2;
 }
 
 .vision > svg{
     position: absolute;
     object-fit: cover;
-    width: 100vw;
+    width: 100dvw;
     z-index: 1;
 }
 
 @media (max-width: 1100px){
 
+    .vision > p {
+        width: 80dvw;
+    }
+
     .vision > svg{
         width: auto;
-        height: 100vh;
+        height: 100dvh;
     }
 
 }
