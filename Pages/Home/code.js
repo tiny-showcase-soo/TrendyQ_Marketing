@@ -18,12 +18,6 @@ let smoothscroll = ScrollSmoother.create({
         smooth: 1,
 })
 
-if(phoneandtabletwidth.matches){
-
-    smoothscroll.kill()
-
-} 
-
 // Mission Spacing
 
 /*
@@ -175,12 +169,6 @@ let navbarscroll = ScrollTrigger.create({
         start: "top top",
         end: "+=5000"
 })
-
-if(phoneandtabletwidth){
-
-    navbarscroll.kill()
-
-}
 
 /*
 gsap.to(dropdown, {
