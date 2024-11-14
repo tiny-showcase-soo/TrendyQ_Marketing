@@ -350,7 +350,7 @@ body{
 }
 
 .slideshow > div > :nth-child(1) > svg > path{
-    filter: drop-shadow(3px 3px 3px black);
+    filter: drop-shadow(3px 3px 3px rgba(25, 25, 25, 0.25));
 }
 
 .slideshow > div > :nth-child(2){
