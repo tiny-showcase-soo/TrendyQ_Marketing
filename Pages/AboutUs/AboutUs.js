@@ -1,20 +1,35 @@
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin)
 
-/* Scroll Smooth */
-
-let smoothscroll = ScrollSmoother.create({
-    smooth: 1.5,
-    wrapper: ".wrap",
-    content: ".content",
-    smoothTouch: 0.01,
-})
-
 /* Standard match media */
 
 const phonewidth = window.matchMedia('(max-width: 600px)')
 const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
 const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
 const laptopwidth = window.matchMedia('(min-width: 1100px)')
+
+/* Scroll Smooth */
+
+let smoothscroll
+
+if(laptopwidth.matches){
+
+    smoothscroll = ScrollSmoother.create({
+        smooth: 1,
+        wrapper: ".wrap",
+        content: ".content",
+        smoothTouch: 0.01,
+    })
+
+}else if(phoneandtabletwidth.matches){
+
+    smoothscroll = ScrollSmoother.create({
+        smooth: 0.01,
+        wrapper: ".wrap",
+        content: ".content",
+        smoothTouch: 0.01,
+    })
+
+}
 
 /* nav bar & drop down */
 
