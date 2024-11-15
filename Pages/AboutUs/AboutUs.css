@@ -398,4 +398,45 @@ p{
 
 }
 
+/* info */
 
+.info{
+    position: relative;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    width: 100dvw;
+    overflow: hidden;
+    z-index: 4;
+}
+
+.info > h2{
+    position: relative;
+    margin: 20px;
+    z-index: 4;
+}
+
+.info > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 70dvw;
+    margin-bottom: 10px;
+    z-index: 4;
+}
+
+.info > div > a{
+    text-decoration: none;
+    color: rgb(180, 0, 0);
+}
+
+@media (max-width: 1100px){
+
+    .info > p {
+        width: 80dvw;
+    }
+
+}
