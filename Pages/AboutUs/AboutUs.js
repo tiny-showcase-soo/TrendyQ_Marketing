@@ -25,6 +25,7 @@ if(laptopwidth.matches){
         smooth: 0.01,
         wrapper: ".wrap",
         content: ".content",
+        smoothTouch: 0.01
     })
 
 }
