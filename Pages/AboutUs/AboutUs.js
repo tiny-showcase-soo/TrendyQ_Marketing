@@ -1280,7 +1280,7 @@ for(let i = 0; i < valuep.length; i++){
         
                 text: "INTEGRITY",
                 chars: "❤🔅✳✔",
-                revealDelay: 0.5,
+                revealDelay: 0.2,
                 speed: 0.3,
         
             },
@@ -1306,7 +1306,7 @@ for(let i = 0; i < valuep.length; i++){
         
                 text: "LOYALTY",
                 chars: "❤🔅✳✔",
-                revealDelay: 0.5,
+                revealDelay: 0.2,
                 speed: 0.3,
         
             },
@@ -1332,7 +1332,7 @@ for(let i = 0; i < valuep.length; i++){
         
                 text: "RESPECT",
                 chars: "❤🔅✳✔",
-                revealDelay: 0.5,
+                revealDelay: 0.2,
                 speed: 0.3,
         
             },
@@ -1358,7 +1358,7 @@ for(let i = 0; i < valuep.length; i++){
         
                 text: "INITIATIVE",
                 chars: "❤🔅✳✔",
-                revealDelay: 0.5,
+                revealDelay: 0.2,
                 speed: 0.3,
         
             },
@@ -1384,7 +1384,7 @@ for(let i = 0; i < valuep.length; i++){
         
                 text: "TRUST",
                 chars: "❤🔅✳✔",
-                revealDelay: 0.5,
+                revealDelay: 0.2,
                 speed: 0.3,
         
             },
