@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin)
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin, ScrambleTextPlugin)
 
 /* Standard match media */
 
@@ -124,6 +124,7 @@ const visionh2 = document.querySelector('.vision > h2')
 const visionp = document.querySelector('.vision > div > p')
 const value = document.querySelector('.value')
 const valueheight = parseFloat(getComputedStyle(value).height)
+const valuep = document.querySelectorAll('.value > p')
 
 // Building Slides Animation
 
@@ -1232,4 +1233,139 @@ gsap.to(".mission > svg > circle", {
 
 })
 
+for(let i = 0; i < valuep.length; i++){
+
+    if (i == 0){
+
+        gsap.to(valuep[i], {
+
+            duration: 1,
+            scrambleText: {
+        
+                text: "INTEGRITY",
+                chars: "❤🔅✳✔",
+                revealDelay: 0.5,
+                speed: 0.3,
+        
+            },
+
+            scrollTrigger: {
+
+                trigger: value,
+                start: "center center+=100",
+                end: "center top",
+                scrub: false,
+                toggleActions: "play none none reverse"
+
+            }
+        
+        })
+
+    }else if (i == 1){
+
+        gsap.to(valuep[i], {
+
+            duration: 1,
+            scrambleText: {
+        
+                text: "LOYALTY",
+                chars: "❤🔅✳✔",
+                revealDelay: 0.5,
+                speed: 0.3,
+        
+            },
+
+            scrollTrigger: {
+
+                trigger: value,
+                start: "center center+=100",
+                end: "center top",
+                scrub: false,
+                toggleActions: "play none none reverse"
+
+            }
+        
+        })
+
+    }else if (i == 2){
+
+        gsap.to(valuep[i], {
+
+            duration: 1,
+            scrambleText: {
+        
+                text: "RESPECT",
+                chars: "❤🔅✳✔",
+                revealDelay: 0.5,
+                speed: 0.3,
+        
+            },
+
+            scrollTrigger: {
+
+                trigger: value,
+                start: "center center+=100",
+                end: "center top",
+                scrub: false,
+                toggleActions: "play none none reverse"
+
+            }
+        
+        })
+
+    }else if (i == 3){
+
+        gsap.to(valuep[i], {
+
+            duration: 1,
+            scrambleText: {
+        
+                text: "INITIATIVE",
+                chars: "❤🔅✳✔",
+                revealDelay: 0.5,
+                speed: 0.3,
+        
+            },
+
+            scrollTrigger: {
+
+                trigger: value,
+                start: "center center+=100",
+                end: "center top",
+                scrub: false,
+                toggleActions: "play none none reverse"
+
+            }
+        
+        })
+
+    }else if (i == 4){
+
+        gsap.to(valuep[i], {
+
+            duration: 1,
+            scrambleText: {
+        
+                text: "TRUST",
+                chars: "❤🔅✳✔",
+                revealDelay: 0.5,
+                speed: 0.3,
+        
+            },
+
+            scrollTrigger: {
+
+                trigger: value,
+                start: "center center+=100",
+                end: "center top",
+                scrub: false,
+                toggleActions: "play none none reverse"
+
+            }
+        
+        })
+
+    }
+
+}
 
