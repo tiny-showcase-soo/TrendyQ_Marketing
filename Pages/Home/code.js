@@ -9,12 +9,25 @@ const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
 /* Scroll Smooth */
 
-let smoothscroll = ScrollSmoother.create({
-        smooth: 1.5,
+if(laptopwidth.matches){
+
+    smoothscroll = ScrollSmoother.create({
+        smooth: 1,
+        wrapper: ".wrap",
+        content: ".content",
+    })
+
+}else if(phoneandtabletwidth.matches){
+
+    smoothscroll = ScrollSmoother.create({
+        smooth: 0.01,
         wrapper: ".wrap",
         content: ".content",
         smoothTouch: 0.01,
-})
+        normalizeScroll: true,
+    })
+
+}
 
 // Mission Spacing
 
