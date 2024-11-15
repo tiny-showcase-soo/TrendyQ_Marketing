@@ -22,10 +22,10 @@ if(laptopwidth.matches){
 }else if(phoneandtabletwidth.matches){
 
     smoothscroll = ScrollSmoother.create({
-        smooth: 0.01,
+        smooth: 0.0001,
         wrapper: ".wrap",
         content: ".content",
-        smoothTouch: 0.01
+        smoothTouch: 0.0001
     })
 
 }
