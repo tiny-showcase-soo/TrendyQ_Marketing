@@ -11,17 +11,23 @@ const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
 let smoothscroll
 
-if (laptopwidth.matches) {
+if(laptopwidth.matches){
+
     smoothscroll = ScrollSmoother.create({
-        smooth: 1.5,
+        smooth: 1,
         wrapper: ".wrap",
         content: ".content",
-        smoothTouch: 0.01 // Set smoothTouch to a low value for smoother scrolling on touch devices
-    });
-} else if (phoneandtabletwidth.matches) {
-    if (smoothscroll) {
-        smoothscroll.kill();
-    }
+    })
+
+}else if(phoneandtabletwidth.matches){
+
+    smoothscroll = ScrollSmoother.create({
+        smooth: 0.00001,
+        wrapper: ".wrap",
+        content: ".content",
+        smoothTouch: 0.00001
+    })
+
 }
 
 /* nav bar & drop down */
