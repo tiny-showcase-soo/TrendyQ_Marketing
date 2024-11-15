@@ -139,7 +139,7 @@ gsap.to(mission, {
 let missionh2split = new SplitText(missionh2, {type: "words"})
 let missionpsplit = new SplitText(missionp, {type: "words"})
 let visionh2split = new SplitText(visionh2, {type: "words"})
-let visionpsplit = new SplitText(visionp, {type: "words"})
+let visionpsplit = new SplitText(visionp, {type: "words lines"})
 
 // Creating Chars Color and Opacity Animation
 
@@ -211,20 +211,28 @@ gsap.from(visionh2split.words, {
 })
 
 
-gsap.fromTo(visionp, {
+gsap.fromTo(visionpsplit.lines, {
 
-    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 20% )",
+    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 0% )",
 
 },{
 
-    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 100%, rgba(255, 255, 255, 0) 110% )",
+    duration: 6, 
+
+    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 90%, rgba(255, 255, 255, 0) 100% )",
 
     scrollTrigger: {
-
         trigger: vision, 
         start: "top bottom-=420",
         end: "center center",
         scrub: true,
+
+    },
+
+    stagger: {
+
+        from: 0,
+        each: 9,
 
     }
 
