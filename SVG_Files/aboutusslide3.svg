@@ -1,41 +1,25 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   width="1100mm"
-   height="650mm"
-   viewBox="0 0 1100 650"
-   version="1.1"
-   id="svg1"
-   sodipodi:docname="aboutusslide3.svg"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#505050"
-     bordercolor="#ffffff"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="1"
-     inkscape:deskcolor="#505050"
-     inkscape:document-units="mm"
-     inkscape:zoom="0.32034936"
-     inkscape:cx="2080.5411"
-     inkscape:cy="1228.3465"
-     inkscape:window-width="1920"
-     inkscape:window-height="1001"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
-  <defs
-     id="defs1" />
-  <g
-     inkscape:label="Layer 1"
-     inkscape:groupmode="layer"
-     id="layer1" />
+<svg width="1100mm" height="650mm" version="1.1" viewBox="0 0 1100 650" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <radialGradient id="radialGradient2" cx="537.09" cy="-162.16" r="190.15" gradientTransform="matrix(1.1934 1.1691 -1.217 1.2423 -358.59 -171.83)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#dc0000" offset="0"/>
+   <stop stop-color="#b40000" offset="1"/>
+  </radialGradient>
+  <filter id="filter8" x="-.28467" y="-.21811" width="1.5693" height="1.4362" color-interpolation-filters="sRGB">
+   <feGaussianBlur stdDeviation="3.3623333"/>
+  </filter>
+  <radialGradient id="radialGradient11" cx="443.83" cy="-8.4311" r="230.85" gradientTransform="matrix(1.5685 0 0 .48399 -252.31 108.67)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff" stop-opacity=".4" offset="0"/>
+   <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+  </radialGradient>
+ </defs>
+ <g stroke-linecap="round">
+  <g stroke-width=".26458">
+   <rect x="-19.05" y="-7.4083" width="1126.1" height="666.75" stroke="#000"/>
+   <path d="m450.31 107.16c-76.714 2e-5 -138.9 62.189-138.9 138.9 0.12653 37.569 15.466 73.485 42.52 99.554l196.22 197.23 196.08-197.37c26.963-26.058 42.245-61.911 42.373-99.408-2e-5 -76.714-62.189-138.9-138.9-138.9-37.497 0.12766-73.491 15.41-99.549 42.373-29.433-26.152-59.91-40.743-99.836-42.373z" fill="url(#radialGradient2)"/>
+   <path d="m450.31 107.16c-76.714 2e-5 -138.9 62.189-138.9 138.9 0.12652 37.569 15.466 73.485 42.519 99.554l1.926 1.9358c-10.229-19.548-15.795-41.428-15.87-63.919 2e-5 -76.714 62.189-138.9 138.9-138.9 39.926 1.6297 70.404 16.222 99.836 42.373 26.058-26.963 62.052-42.245 99.549-42.373 36.712 1e-5 70.001 14.348 94.836 37.609-23.1-44.646-69.675-75.18-123.41-75.18-37.497 0.12766-73.491 15.41-99.549 42.373-29.432-26.152-59.91-40.743-99.836-42.373z" fill="url(#radialGradient11)"/>
+  </g>
+  <path d="m578.76 186.9-28.812-37.605" fill="#fff" fill-opacity=".2" filter="url(#filter8)" stroke="#000" stroke-width=".26458"/>
+ </g>
 </svg>
