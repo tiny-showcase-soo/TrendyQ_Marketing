@@ -106,7 +106,7 @@ const missionp = document.querySelector('.mission > p')
 const vision = document.querySelector('.vision')
 const visionheight = parseFloat(getComputedStyle(vision).height)
 const visionh2 = document.querySelector('.vision > h2')
-const visionp = document.querySelector('.vision > p')
+const visionp = document.querySelector('.vision > div > p')
 
 // Building Slides Animation
 
@@ -210,15 +210,28 @@ gsap.from(visionh2split.words, {
 
 })
 
-gsap.set(visionpsplit.words, {
 
-    backgroundColor: "rgba(255, 255, 255, 0.8)"
+gsap.fromTo(visionp, {
+
+    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 20% )",
+
+},{
+
+    background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 100%, rgba(255, 255, 255, 0) 110% )",
+
+    scrollTrigger: {
+
+        trigger: vision, 
+        start: "top bottom-=420",
+        end: "center center",
+        scrub: true,
+
+    }
 
 })
 
 gsap.from(visionpsplit.words, {
 
-    backgroundColor: "rgba(255, 255, 255, 0)",
     opacity: 0.2,
 
     scrollTrigger: {

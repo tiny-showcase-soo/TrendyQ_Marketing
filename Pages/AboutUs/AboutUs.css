@@ -271,10 +271,13 @@ p{
     z-index: 2;
 }
 
-.vision > p{
-    position: relative;
+.vision > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
     width: 70dvw;
-    z-index: 2;
 }
 
 .vision > svg{
@@ -284,9 +287,14 @@ p{
     z-index: 1;
 }
 
+.vision > div > p{
+    width: max-content;
+    z-index: 2;
+}
+
 @media (max-width: 1100px){
 
-    .vision > p {
+    .vision > div {
         width: 80dvw;
     }
 
