@@ -26,7 +26,7 @@ if(laptopwidth.matches){
         wrapper: ".wrap",
         content: ".content",
         smoothTouch: 0.01,
-        ignoreMobileResize: true
+        normalizeScroll: true,
     })
 
 }
