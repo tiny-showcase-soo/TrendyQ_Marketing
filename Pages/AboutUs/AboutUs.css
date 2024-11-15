@@ -436,8 +436,12 @@ p{
 
 @media (max-width: 1100px){
 
-    .info > p {
-        width: 80dvw;
+    .info > h2{
+        font-size: 20px;
+    }
+
+    .info > div {
+        width: 90dvw;
     }
 
 }
