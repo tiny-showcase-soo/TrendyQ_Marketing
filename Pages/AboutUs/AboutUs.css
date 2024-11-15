@@ -410,6 +410,7 @@ p{
     width: 100dvw;
     overflow: hidden;
     z-index: 4;
+    background-color: white;
 }
 
 .info > h2{

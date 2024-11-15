@@ -125,6 +125,8 @@ const visionp = document.querySelector('.vision > div > p')
 const value = document.querySelector('.value')
 const valueheight = parseFloat(getComputedStyle(value).height)
 const valuep = document.querySelectorAll('.value > p')
+const info = document.querySelector('.info')
+const infoheight = parseFloat(getComputedStyle(info).height)
 
 // Building Slides Animation
 
@@ -158,6 +160,18 @@ gsap.to(vision, {
         trigger: vision,
         start: "bottom bottom",
         end: `bottom+=${valueheight} bottom`,
+        pin: true,
+        scrub: true,
+    }
+
+})
+
+gsap.to(value, {
+
+    scrollTrigger: {
+        trigger: value,
+        start: "bottom bottom",
+        end: `bottom+=${infoheight} bottom`,
         pin: true,
         scrub: true,
     }
