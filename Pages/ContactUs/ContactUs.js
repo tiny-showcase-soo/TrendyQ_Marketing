@@ -9,12 +9,81 @@ let smoothscroll = ScrollSmoother.create({
     smoothTouch: 0.01,
 })
 
-/* navbar */
+/* Standard match media */
 
-const navbar = document.querySelector(".navbar")
+const phonewidth = window.matchMedia('(max-width: 600px)')
+const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
+const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
+const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
-gsap.to(navbar, {
-    scrollTrigger: {
+/* nav bar & drop down */
+
+const body = document.querySelector('body')
+const navbar = document.querySelector('.navbar')
+const navbarheight = parseFloat(getComputedStyle(navbar).height)
+const openmenu = document.querySelector('.navbar > :nth-child(6)')
+const dropdownclipP = document.querySelector('#dropdownclipP > circle')
+const dropdown = document.querySelector('.dropdown')
+const closemenu = document.querySelector('.dropdown > :nth-child(1)')
+const dropdownWidth = parseFloat(getComputedStyle(dropdown).width)
+const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
+
+dropdownclipP.setAttribute("cx" , `${dropdownWidth}px`)
+dropdownclipP.setAttribute("cy" , 40)
+
+let dropdownMaxSide = 0
+
+if(dropdownHeight > dropdownWidth){
+    dropdownMaxSide = dropdownHeight
+}else{
+    dropdownMaxSide = dropdownWidth
+}
+
+openmenu.onclick = function(){
+    dropdown.style.top = `${window.pageYOffset}px`
+    dropdown.style.display = "flex"
+    smoothscroll.paused(true)
+    body.style.overflowY = "hidden"
+
+    gsap.fromTo(dropdownclipP, {
+
+        duration: 1,
+        attr: {r: 0}
+
+    },
+    {
+
+        duration: 0.8,
+        ease: "power2.in",
+        attr: {r: dropdownMaxSide * 1.3}
+
+    })
+}
+
+closemenu.onclick = function(){
+    body.style.overflowY = "auto"
+    smoothscroll.paused(false)
+
+    gsap.fromTo(dropdownclipP, {
+
+        duration: 1,
+        attr: {r: dropdownMaxSide * 1.3}
+
+    },
+    {
+
+        duration: 0.8,
+        ease: "power2.in",
+        attr: {r: 0}
+
+    })
+
+    setTimeout(function(){
+        dropdown.style.display = "none"
+    }, 1000)
+}
+
+let navbarscroll = ScrollTrigger.create({
         normalizeScroll: true,
         anticipatePin: 1,
         trigger: navbar,
@@ -22,27 +91,5 @@ gsap.to(navbar, {
         pinSpacing: false,
         toggleActions: "play none none none",
         start: "top top",
-        end: "+=4500"
-    }
+        end: "+=5000"
 })
-
-/* drop down */
-
-const body = document.querySelector('body')
-const dropdown = document.querySelector('.dropdown')
-const opendropdown = document.querySelector('.navbar > :nth-child(6)')
-const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
-
-opendropdown.onclick = function(){
-    dropdown.style.top = `${window.pageYOffset}px`
-    dropdown.style.display = "flex"
-    smoothscroll.paused(true)
-    body.style.overflowY = "hidden"
-}
-
-closedropdown.onclick = function(){
-    dropdown.style.display = "none"
-    body.style.overflowY = "auto"
-    smoothscroll.paused(false)
-}
-
