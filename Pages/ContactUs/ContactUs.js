@@ -1,5 +1,12 @@
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
 
+/* Standard match media */
+
+const phonewidth = window.matchMedia('(max-width: 600px)')
+const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
+const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
+const laptopwidth = window.matchMedia('(min-width: 1100px)')
+
 /* Scroll Smooth */
 
 if(laptopwidth.matches){
@@ -21,13 +28,6 @@ if(laptopwidth.matches){
     })
 
 }
-
-/* Standard match media */
-
-const phonewidth = window.matchMedia('(max-width: 600px)')
-const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
-const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
-const laptopwidth = window.matchMedia('(min-width: 1100px)')
 
 /* nav bar & drop down */
 
