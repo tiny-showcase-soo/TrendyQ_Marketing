@@ -255,6 +255,7 @@ p{
 
     .map > div > iframe{
         width: 90dvw;
+        margin: 20px 0 10px 0;
         aspect-ratio: 1/0.8;
     }
 
