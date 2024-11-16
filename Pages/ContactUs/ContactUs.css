@@ -250,12 +250,19 @@ p{
     .map > div{
         flex-direction: column;
         justify-content: center;
-        align-items: flex-start;
+        align-items: center;
     }
 
     .map > div > iframe{
         width: 90dvw;
         aspect-ratio: 1/0.8;
+    }
+
+    .map > div > div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
     }
 
 }
