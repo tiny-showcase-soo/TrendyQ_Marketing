@@ -1,6 +1,9 @@
-
 User-agent: *
-Disallow:
+Disallow: /
+Allow: /index.html
+Allow: /Pages/AboutUs/AboutUs.html
+Allow: /ContactUs/ContactUs.html
+Allow: /Shop/Shop.html
 
 Sitemap: https://www.trendyqmarketing.co/sitemap.xml
 
