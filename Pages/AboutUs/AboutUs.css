@@ -46,7 +46,7 @@ p{
     flex-direction: row;
     justify-content: flex-end;
     align-items: center;
-    width: 70dvw;
+    width: 72.5dvw;
     height: var(--navbar-height);
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgba(25, 25, 25, 0.25);
