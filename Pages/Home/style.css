@@ -116,7 +116,7 @@ body{
 }
 
 .navbar > :nth-child(2) > :nth-child(1){
-    margin: 0 20px 0 20px;
+    margin: 0 30px 0 30px;
 }
 
 .navbar > :nth-child(2) > :nth-child(2){
@@ -136,7 +136,7 @@ body{
 
 .navbar > :nth-child(2) > :nth-child(6){
     display: none;
-    margin-right: 2rem;
+    margin-right: 30px;
     transition: fill 0.5s linear;
 }
 
@@ -164,7 +164,7 @@ body{
         background: radial-gradient(rgb(220, 0, 0), rgb(180, 0, 0));
     }
     .navbar > :nth-child(2) > :nth-child(1){
-        margin: 0 auto 0 2rem;
+        margin: 0 auto 0 30px;
     }
     .navbar > :nth-child(2) > :nth-child(2){
         margin: 0;
@@ -174,7 +174,7 @@ body{
     }
     .navbar > :nth-child(2) > :nth-child(6){
         display: flex;
-        margin: 0 2rem 0 auto;
+        margin: 0 30px 0 auto;
     }
 }
 
