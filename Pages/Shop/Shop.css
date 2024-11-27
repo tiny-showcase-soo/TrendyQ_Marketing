@@ -170,3 +170,34 @@ p{
     }
 }
 
+/* search */
+
+.search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70dvw;
+    height: 120px;
+}
+
+.search > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    height: max-content;
+    border: 3px solid rgb(25, 25, 25);
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.search > div > input{
+    border: none;
+    background: none;
+    width: 300px;
+    height: 30px;
+    color: rgb(25, 25, 25);
+    outline: none;
+}
+
