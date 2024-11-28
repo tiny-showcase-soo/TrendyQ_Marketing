@@ -40,7 +40,7 @@ searchbar.addEventListener('keyup', function(input){
                 <div>
                     <img src="${products[i].image}" alt="${products[i].name}"/>
                     <p>${products[i].name}</p>
-                    <p>${products[i].price}</p>
+                    <p>RM ${products[i].price}</p>
                 </div>
             `)
 
@@ -55,7 +55,7 @@ searchbar.addEventListener('keyup', function(input){
                 <div>
                     <img src="${search_array[i].image}" alt="${search_array[i].name}"/>
                     <p>${search_array[i].name}</p>
-                    <p>${search_array[i].price}</p>
+                    <p>RM ${search_array[i].price}</p>
                 </div>
             `);
         }
@@ -70,7 +70,7 @@ for(let i = 0; i < products.length; i++){
         <div>
             <img src="${products[i].image}" alt="${products[i].name}"/>
             <p>${products[i].name}</p>
-            <p>${products[i].price}</p>
+            <p>RM ${products[i].price}</p>
         </div>
     `)
 
