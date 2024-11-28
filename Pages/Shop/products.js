@@ -17,7 +17,7 @@ let products = [{
 }]
 
 let products_lower = [...new Set(products.map(item => ({
-    name: item.name.toLowerCase(),
+    name: item.name,
     image: item.image,
     price: item.price
 })))]
@@ -28,7 +28,7 @@ searchbar.addEventListener('keyup', function(input){
 
     let keyin = input.target.value.toLowerCase()
 
-    search_array = products_lower.filter(product => product.name.includes(keyin))
+    search_array = products_lower.filter(product => product.name.toLowerCase().includes(keyin))
 
     if(keyin == ''){
 
