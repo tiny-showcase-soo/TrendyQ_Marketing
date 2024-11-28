@@ -16,31 +16,31 @@ let products = [{
 
 }]
 
-let product_array = [...new Set(products.map(items => items.name.toLowerCase()))]
-let key_array = []
-let search_result = []
+let products_lower = [...new Set(products.map(item => ({
+    name: item.name.toLowerCase(),
+    image: item.image,
+    price: item.price
+})))]
 
-searchbar.addEventListener('keyup', function(key){
+let search_array = []
 
-    let x = key.target.value.toLowerCase()
+searchbar.addEventListener('keyup', function(input){
 
-    key_array.push(x)
+    let keyin = input.target.value
 
-    search_result = [...new Set(product_array.filter(name => name.includes(key_array)))]
+    search_array = products_lower.filter(product => product.name.includes(keyin))
+
+    product_container.innerHTML = ''; // Clear previous results
+
+    for (let i = 0; i < search_array.length; i++) {
+        product_container.insertAdjacentHTML("beforeend", `
+            <div>
+                <img src="${search_array[i].image}" alt="${search_array[i].name}"/>
+                <p>${search_array[i].name}</p>
+                <p>${search_array[i].price}</p>
+            </div>
+        `);
+    }
 
 })
-
-for(let i = 0; i < search_result.length; i++){
-
-    product_container.insertAdjacentHTML("beforeend", `
-        
-        <div>
-            <img src = "${search_result[i].image}" alt = "${search_result[i].name}"/>
-            <p>${search_result[i].name}</p>
-            <p>${search_result[i].price}</p>
-        </div>
-    
-    `)
-
-}
 
