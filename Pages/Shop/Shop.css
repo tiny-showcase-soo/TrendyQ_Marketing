@@ -214,10 +214,12 @@ p{
 .product_container > div{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
-    width: 100%;
-    height: max-content;
+    border-radius: 10px;
+    width: 335px;
+    height: 450px;
+    border: 2px solid rgb(180, 0, 0);
 }
 
 .product_container > div > img{
@@ -229,11 +231,10 @@ p{
 
 .product_container > div > :nth-child(2){
     font-size: 25px;
-    margin: 10px;
 }
 
 .product_container > div > :nth-child(3){
     font-size: 15px;
-    margin: 0 10px 10px 10px;
+    color: rgb(180, 0 ,0);
 }
 
