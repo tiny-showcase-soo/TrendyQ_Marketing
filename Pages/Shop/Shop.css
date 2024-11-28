@@ -228,6 +228,7 @@ p{
     height: 280px;
     object-fit: cover;
     border-radius: 10px;
+    box-shadow: 3px 3px 10px rgba(25, 25, 25, 0.25);
 }
 
 .product_container > div > :nth-child(2){
