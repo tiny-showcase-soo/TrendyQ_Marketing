@@ -87,6 +87,7 @@ searchbar.addEventListener('keyup', function(input){
             productMore.addEventListener('click', function() {
                 gsap.to(productCard, {
                     rotateY: 90,
+                    ease: "none",
                     duration: 0.25,
                     onComplete: function() {
                         productImage.style.display = "none"
@@ -97,6 +98,7 @@ searchbar.addEventListener('keyup', function(input){
                         productClose.style.display = "flex"
                         gsap.to(productCard, {
                             rotateY: 180,
+                            ease: "none",
                             duration: 0.25
                         })
                     }
@@ -106,6 +108,7 @@ searchbar.addEventListener('keyup', function(input){
             productClose.addEventListener('click', function(){
                 gsap.to(productCard, {
                     rotateY: 270,
+                    ease: "none",
                     duration: 0.25,
                     onComplete: function(){
                         productImage.style.display = "flex"
@@ -116,6 +119,7 @@ searchbar.addEventListener('keyup', function(input){
                         productClose.style.display = "none"
                         gsap.to(productCard, {
                             rotateY: 360,
+                            ease: "none",
                             duration: 0.25,
                             onComplete: function(){
                                 gsap.set(productCard, {
@@ -180,6 +184,7 @@ searchbar.addEventListener('keyup', function(input){
             productMore.addEventListener('click', function() {
                 gsap.to(productCard, {
                     rotateY: 90,
+                    ease: "none",
                     duration: 0.25,
                     onComplete: function() {
                         productImage.style.display = "none"
@@ -190,6 +195,7 @@ searchbar.addEventListener('keyup', function(input){
                         productClose.style.display = "flex"
                         gsap.to(productCard, {
                             rotateY: 180,
+                            ease: "none",
                             duration: 0.25
                         })
                     }
@@ -199,6 +205,7 @@ searchbar.addEventListener('keyup', function(input){
             productClose.addEventListener('click', function(){
                 gsap.to(productCard, {
                     rotateY: 270,
+                    ease: "none",
                     duration: 0.25,
                     onComplete: function(){
                         productImage.style.display = "flex"
@@ -209,6 +216,7 @@ searchbar.addEventListener('keyup', function(input){
                         productClose.style.display = "none"
                         gsap.to(productCard, {
                             rotateY: 360,
+                            ease: "none",
                             duration: 0.25,
                             onComplete: function(){
                                 gsap.set(productCard, {
@@ -273,6 +281,7 @@ for(let i = 0; i < products.length; i++){
     productMore.addEventListener('click', function() {
         gsap.to(productCard, {
             rotateY: 90,
+            ease: "none",
             duration: 0.25,
             onComplete: function() {
                 productImage.style.display = "none"
@@ -283,6 +292,7 @@ for(let i = 0; i < products.length; i++){
                 productClose.style.display = "flex"
                 gsap.to(productCard, {
                     rotateY: 180,
+                    ease: "none",
                     duration: 0.25
                 })
             }
@@ -292,6 +302,7 @@ for(let i = 0; i < products.length; i++){
     productClose.addEventListener('click', function(){
         gsap.to(productCard, {
             rotateY: 270,
+            ease: "none",
             duration: 0.25,
             onComplete: function(){
                 productImage.style.display = "flex"
@@ -302,6 +313,7 @@ for(let i = 0; i < products.length; i++){
                 productClose.style.display = "none"
                 gsap.to(productCard, {
                     rotateY: 360,
+                    ease: "none",
                     duration: 0.25,
                     onComplete: function(){
                         gsap.set(productCard, {
