@@ -214,7 +214,7 @@ p{
     align-items: center;
     width: 70dvw;
     height: max-content;
-    perspective: 2000px;
+    perspective: 2500px;
 }
 
 .product_container > div{
