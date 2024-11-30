@@ -220,7 +220,7 @@ p{
     align-items: center;
     border-radius: 10px;
     width: 320px;
-    height: 460px;
+    aspect-ratio: 2/3;
 }
 
 .product_container > div > img{
@@ -241,12 +241,29 @@ p{
     color: white;
 }
 
-.product_container > div > a{
-    text-decoration: none;
+.product_container > div > :nth-child(4){
     color: white;
     background-color: rgb(25, 25, 25);
     padding: 10px;
     border-radius: 7px;
+    cursor: pointer;
+}
+
+.product_container > div > :nth-child(5){
+    display: none;
+    color: white;
+    margin: 0 20px 0 20px;
+    transform: rotateY(180deg);
+}
+
+.product_container > div > :nth-child(6){
+    display: none;
+    color: white;
+    background-color: rgb(25, 25, 25);
+    padding: 10px;
+    border-radius: 7px;
+    transform: rotateY(180deg);
+    cursor: pointer;
 }
 
 .product_container > div > svg{
