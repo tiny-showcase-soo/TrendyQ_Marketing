@@ -219,7 +219,7 @@ p{
 .product_container > div{
     width: max-content;
     height: max-content;
-    perspective: 2500px;
+    perspective: 3000px;
 }
 
 .product_container > div > div{
