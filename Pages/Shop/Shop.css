@@ -214,6 +214,7 @@ p{
     align-items: center;
     width: 70dvw;
     height: max-content;
+    perspective: 2000px;
 }
 
 .product_container > div{
@@ -224,6 +225,7 @@ p{
     border-radius: 10px;
     width: 320px;
     aspect-ratio: 2/3;
+    transform-style: preserve-3d;
 }
 
 .product_container > div > img{
