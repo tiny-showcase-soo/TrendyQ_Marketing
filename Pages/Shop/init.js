@@ -21,5 +21,3 @@ const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
 
 const product_container = document.querySelector('.product_container')
 const searchbar = document.querySelector('.search > div > input')
-
-

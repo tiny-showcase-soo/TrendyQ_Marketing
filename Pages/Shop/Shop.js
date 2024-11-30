@@ -92,3 +92,16 @@ let navbarscroll = ScrollTrigger.create({
         end: "+=5000"
 })
 
+/* 3D product view */
+
+let productContainerScrollPos = product_container.getBoundingClientRect().top + window.scrollY
+let productContainerHeight = product_container.scrollHeight
+
+let productContainerScrollPercentage = 100 * (productContainerScrollPos/productContainerHeight)
+
+window.addEventListener('scroll', function(){
+
+    product_container.style.perspectiveOrigin = `center ${productContainerScrollPercentage}%`
+
+})
+
