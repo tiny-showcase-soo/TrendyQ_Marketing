@@ -93,15 +93,59 @@ let navbarscroll = ScrollTrigger.create({
 })
 
 /* 3D product view */
+let productContainerScrollPos
+let productContainerHeight = product_container.getBoundingClientRect().height
 
-let productContainerScrollPos = product_container.getBoundingClientRect().top + window.scrollY
-let productContainerHeight = product_container.scrollHeight
+searchbar.addEventListener('keyup', function(){
 
-let productContainerScrollPercentage = 100 * (productContainerScrollPos/productContainerHeight)
+    product_container_card = document.querySelectorAll('.product_container > div')
+    product_container_more = document.querySelectorAll('.product_container > div > :nth-child(4)')
+    product_container_close = document.querySelectorAll('.product_container > div > :nth-child(6)')
 
-window.addEventListener('scroll', function(){
+    for(let i = 0; i < product_container_card.length; i++){
 
-    product_container.style.perspectiveOrigin = `center ${productContainerScrollPercentage}%`
+        product_container_more[i].addEventListener('click', function(){
+    
+            productContainerScrollPos = productContainerHeight/(2-i)
+            product_container.style.perspectiveOrigin = `center ${productContainerScrollPos - 300}px`
+    
+        })
+    
+    }
+    
+    for(let i = 0; i < product_container_card.length; i++){
+    
+        product_container_close[i].addEventListener('click', function(){
+    
+            productContainerScrollPos = productContainerHeight/(2-i)
+            product_container.style.perspectiveOrigin = `center ${productContainerScrollPos - 300}px`
+    
+        })
+    
+    }
+
+    console.log(product_container_card.length)
 
 })
 
+for(let i = 0; i < product_container_card.length; i++){
+
+    product_container_more[i].addEventListener('click', function(){
+
+        productContainerScrollPos = productContainerHeight/(2-i)
+        product_container.style.perspectiveOrigin = `center ${productContainerScrollPos - 300}px`
+
+    })
+
+}
+
+for(let i = 0; i < product_container_card.length; i++){
+
+    product_container_close[i].addEventListener('click', function(){
+
+        productContainerScrollPos = productContainerHeight/(2-i)
+        product_container.style.perspectiveOrigin = `center ${productContainerScrollPos - 300}px`
+
+    })
+
+}

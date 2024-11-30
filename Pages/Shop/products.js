@@ -228,7 +228,6 @@ searchbar.addEventListener('keyup', function(input){
                 })
             })
         }
-
     }
 
 })
@@ -324,8 +323,11 @@ for(let i = 0; i < products.length; i++){
             }
         })
     })
+
+    product_container_card = document.querySelectorAll('.product_container > div')
+    product_container_more = document.querySelectorAll('.product_container > div > :nth-child(4)')
+    product_container_close = document.querySelectorAll('.product_container > div > :nth-child(6)')
+
 }
-
-
 
 
