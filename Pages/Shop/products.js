@@ -41,6 +41,7 @@ searchbar.addEventListener('keyup', function(input){
 
         for(let i = 0; i < products.length; i++){
 
+            let productFor3D = document.createElement('div')
             let productCard = document.createElement('div')
             let productImage = document.createElement('img')
             let productName = document.createElement('p')
@@ -57,7 +58,8 @@ searchbar.addEventListener('keyup', function(input){
             productDescription.textContent = `${products[i].description}`
             productClose.textContent = "Close"
         
-            product_container.appendChild(productCard)
+            product_container.appendChild(productFor3D)
+            productFor3D.appendChild(productCard)
             productCard.appendChild(productImage)
             productCard.appendChild(productName)
             productCard.appendChild(productPrice)
@@ -138,6 +140,7 @@ searchbar.addEventListener('keyup', function(input){
 
         for(let i = 0; i < search_array.length; i++){
 
+            let productFor3D = document.createElement('div')
             let productCard = document.createElement('div')
             let productImage = document.createElement('img')
             let productName = document.createElement('p')
@@ -154,7 +157,8 @@ searchbar.addEventListener('keyup', function(input){
             productDescription.textContent = `${search_array[i].description}`
             productClose.textContent = "Close"
         
-            product_container.appendChild(productCard)
+            product_container.appendChild(productFor3D)
+            productFor3D.appendChild(productCard)
             productCard.appendChild(productImage)
             productCard.appendChild(productName)
             productCard.appendChild(productPrice)
@@ -234,6 +238,7 @@ searchbar.addEventListener('keyup', function(input){
 
 for(let i = 0; i < products.length; i++){
 
+    let productFor3D = document.createElement('div')
     let productCard = document.createElement('div')
     let productImage = document.createElement('img')
     let productName = document.createElement('p')
@@ -250,7 +255,8 @@ for(let i = 0; i < products.length; i++){
     productDescription.textContent = `${products[i].description}`
     productClose.textContent = "Close"
 
-    product_container.appendChild(productCard)
+    product_container.appendChild(productFor3D)
+    productFor3D.appendChild(productCard)
     productCard.appendChild(productImage)
     productCard.appendChild(productName)
     productCard.appendChild(productPrice)
@@ -323,10 +329,6 @@ for(let i = 0; i < products.length; i++){
             }
         })
     })
-
-    product_container_card = document.querySelectorAll('.product_container > div')
-    product_container_more = document.querySelectorAll('.product_container > div > :nth-child(4)')
-    product_container_close = document.querySelectorAll('.product_container > div > :nth-child(6)')
 
 }
 

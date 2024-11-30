@@ -214,10 +214,15 @@ p{
     align-items: center;
     width: 70dvw;
     height: max-content;
-    perspective: 2500px;
 }
 
 .product_container > div{
+    width: max-content;
+    height: max-content;
+    perspective: 2500px;
+}
+
+.product_container > div > div{
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
@@ -228,25 +233,25 @@ p{
     transform-style: preserve-3d;
 }
 
-.product_container > div > img{
+.product_container > div > div > img{
     width: 250px;
-    height: 280px;
+    aspect-ratio: 1/1;
     object-fit: cover;
     border-radius: 10px;
     box-shadow: 3px 3px 10px rgba(25, 25, 25, 0.25);
 }
 
-.product_container > div > :nth-child(2){
+.product_container > div > div > :nth-child(2){
     font-size: 25px;
     color: white;
 }
 
-.product_container > div > :nth-child(3){
+.product_container > div > div > :nth-child(3){
     font-size: 15px;
     color: white;
 }
 
-.product_container > div > :nth-child(4){
+.product_container > div > div > :nth-child(4){
     color: white;
     background-color: rgb(25, 25, 25);
     padding: 10px;
@@ -255,7 +260,7 @@ p{
     user-select: none;
 }
 
-.product_container > div > :nth-child(5){
+.product_container > div > div > :nth-child(5){
     display: none;
     color: white;
     margin: 0 20px 0 20px;
@@ -263,7 +268,7 @@ p{
     text-align: justify;
 }
 
-.product_container > div > :nth-child(6){
+.product_container > div > div > :nth-child(6){
     display: none;
     color: white;
     background-color: rgb(25, 25, 25);
@@ -274,7 +279,7 @@ p{
     user-select: none;
 }
 
-.product_container > div > svg{
+.product_container > div > div > svg{
     position: absolute;
     width: 320px;
     z-index: -1;
