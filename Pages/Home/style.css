@@ -9,6 +9,7 @@
 body{
     overflow-x: hidden;
     font-family: Satoshi-Regular;
+    letter-spacing: -0.02em;
     min-height: 100vh;
     background-color: white;
 }
