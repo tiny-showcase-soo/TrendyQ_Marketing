@@ -190,6 +190,7 @@ p{
     align-items: center;
     width: 100dvw;
     height: 100dvh;
+    text-align: justify;
 }
 
 .title > svg{
@@ -217,6 +218,7 @@ p{
     overflow: hidden;
     color: white;
     z-index: 1;
+    text-align: justify;
 }
 
 .mission > h2{
@@ -263,6 +265,7 @@ p{
     width: 100dvw;
     overflow: hidden;
     z-index: 2;
+    text-align: justify;
 }
 
 .vision > h2{
@@ -288,7 +291,6 @@ p{
 }
 
 .vision > div > p{
-    width: max-content;
     z-index: 2;
 }
 
