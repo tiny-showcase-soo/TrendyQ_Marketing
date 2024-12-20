@@ -1,12 +1,5 @@
 gsap.registerPlugin(ScrollTrigger , ScrollSmoother)
 
-/* Standard match media */
-
-const phonewidth = window.matchMedia('(max-width: 600px)')
-const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
-const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
-const laptopwidth = window.matchMedia('(min-width: 1100px)')
-
 /* Scroll Smooth */
 
 if(laptopwidth.matches){
@@ -39,14 +32,6 @@ missionspacing.style.height = `${navbarheight}px`
 */
 
 // drop down
-
-const body = document.querySelector('body')
-const dropdownclipP = document.querySelector('#dropdownclipP > circle')
-const dropdown = document.querySelector('.dropdown')
-const dropdownWidth = parseFloat(getComputedStyle(dropdown).width)
-const dropdownHeight = parseFloat(getComputedStyle(dropdown).height)
-const opendropdown = document.querySelector('.navbar > :nth-child(2) > :nth-child(6)')
-const closedropdown = document.querySelector('.dropdown > :nth-child(1)')
 
 dropdownclipP.setAttribute("cx" , `${dropdownWidth}px`)
 dropdownclipP.setAttribute("cy" , 80)
@@ -102,11 +87,6 @@ closedropdown.onclick = function(){
 }
 
 /* Nav Bar */
-
-const topbar = document.querySelector('.navbar > :nth-child(1)')
-const topbarheight = parseFloat(getComputedStyle(topbar).height)
-const navbarnotop = document.querySelector('.navbar > :nth-child(2)')
-const navbar = document.querySelector(".navbar")
 
 window.addEventListener('scroll', function(){
 
@@ -196,10 +176,6 @@ gsap.to(dropdown, {
 
 // Slide Show
 
-const arrowleft = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(1)')
-const arrowright = document.querySelector('.slideshow > div > :nth-child(1) > :nth-child(2)')
-const slideshow = document.querySelector('.slideshow > div > :nth-child(2)')
-
 let slideindex = 1
 
 setInterval(function(){
@@ -251,8 +227,6 @@ arrowleft.onclick = function(){
 
 // Discover
 
-const discoverbtn = document.querySelectorAll(':is(.discover > div) > div > div:nth-child(2) > a')
-
 for(let i = 0; i < discoverbtn.length; i++){
 
     gsap.to(discoverbtn[i],{
@@ -279,8 +253,6 @@ gsap.to(discoverbtn, {
 })
 
 // Top pick phone
-
-const toppickphonespan = document.querySelector('.toppickphone > :nth-child(3)')
 
         /* New Images, create index for word and image swap */
 
