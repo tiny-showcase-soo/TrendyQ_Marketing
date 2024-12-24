@@ -17,6 +17,8 @@ let products = [{
 
 }]
 
+products.sort((a, z) => a.name.localeCompare(z.name))
+
 /* front card */
 
 let products_lower = [...new Set(products.map(item => ({
