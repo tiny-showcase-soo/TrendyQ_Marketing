@@ -18,11 +18,13 @@ body{
     color: white;
 }
 
+/*
     .pagesidedesign{
         position: absolute;
         width: 100dvw;
         z-index: -1;
     }
+*/
 
 @media(max-width: 1100px){
 
