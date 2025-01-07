@@ -225,7 +225,7 @@ p{
 .product_container > div > div{
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
     width: 320px;
     aspect-ratio: 2/3;
@@ -238,6 +238,7 @@ p{
     aspect-ratio: 1/1;
     object-fit: cover;
     border: 2px solid rgb(25, 25, 25);
+    margin-top: 30px;
 }
 
 .product_container > div > div > :nth-child(2){
@@ -253,6 +254,7 @@ p{
     padding: 10px;
     cursor: pointer;
     user-select: none;
+    margin-bottom: 30px;
 }
 
 .product_container > div > div > :nth-child(5){
@@ -293,6 +295,19 @@ p{
 
     .product_container > div{
         margin-bottom: 40px;
+    }
+
+    .product_container > div > div{
+        width: 300px;
+        aspect-ratio: 4/7;
+    }
+
+    .product_container > div > div > :nth-child(5){
+        margin: 20px;
+    }
+
+    .product_container > div > div > img{
+        margin: 20px;
     }
 
 }
