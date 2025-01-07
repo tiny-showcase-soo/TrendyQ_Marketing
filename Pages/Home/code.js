@@ -346,4 +346,10 @@ Their Awards section goes here
 
 */
 
+// Social Media Footer Links
 
+function windowToFacebook(){
+
+    window.location.href = "https://www.facebook.com/profile.php?id=61568532200587&mibextid=ZbWKwL"
+
+}
