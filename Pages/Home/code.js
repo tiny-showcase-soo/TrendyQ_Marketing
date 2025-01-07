@@ -112,7 +112,16 @@ window.addEventListener('scroll', function(){
 
         gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
 
-            scale: 0.8,
+            scale: 0.85,
+            x: -20,
+            duration: 0.5
+
+        })
+
+        gsap.to(NavBarTEXT, {
+
+            scale: 0.85,
+            margin: `0 1.6rem 0 1.6rem`,
             duration: 0.5
 
         })
@@ -142,6 +151,15 @@ window.addEventListener('scroll', function(){
         gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
 
             scale: 1,
+            x: 0,
+            duration: 0.5
+
+        })
+
+        gsap.to(NavBarTEXT, {
+
+            scale: 1,
+            margin: `0 2rem 0 2rem`,
             duration: 0.5
 
         })
