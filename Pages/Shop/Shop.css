@@ -230,14 +230,15 @@ p{
     width: 320px;
     aspect-ratio: 2/3;
     transform-style: preserve-3d;
-    border: 2px solid rgb(25, 25, 25);
+    font-weight: 500;
+    border: 2px solid rgb(180, 0, 0);
 }
 
 .product_container > div > div > img{
     width: 250px;
     aspect-ratio: 1/1;
     object-fit: cover;
-    border: 2px solid rgb(25, 25, 25);
+    border: 2px solid rgb(180, 0, 0);
     margin-top: 30px;
 }
 
@@ -250,7 +251,7 @@ p{
 }
 
 .product_container > div > div > :nth-child(4){
-    border: 2px solid rgb(25, 25, 25);
+    border: 2px solid rgb(180, 0, 0);
     padding: 10px;
     cursor: pointer;
     user-select: none;
@@ -266,7 +267,7 @@ p{
 
 .product_container > div > div > :nth-child(6){    
     display: none;
-    border: 2px solid rgb(25, 25, 25);
+    border: 2px solid rgb(180, 0, 0);
     padding: 10px;
     transform: rotateY(180deg);
     cursor: pointer;
