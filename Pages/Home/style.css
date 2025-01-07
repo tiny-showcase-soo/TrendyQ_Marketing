@@ -730,9 +730,7 @@ body{
         height: 200px;
         border-radius: 100%;
         background-color: transparent;
-        border: none;
-        box-shadow: 0 0 20px 10px rgb(220, 0, 0);
-        transition: box-shadow 1.2s ease-in-out;
+        border: 2px solid rgb(180, 0, 0);
     }
 
     .shopnowphone{
@@ -789,6 +787,7 @@ Their Awards section goes here
 
 .member > div > p{
     font-size: 1.5rem;
+    text-align: center;
     color: white;
 }
 

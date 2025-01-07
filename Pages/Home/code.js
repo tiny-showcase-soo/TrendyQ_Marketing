@@ -356,20 +356,6 @@ if(phonewidth.matches){
 
 }
 
-let TPPS = 0;
-
-setInterval(function(){
-
-    if(TPPS == 0){
-        TPPS++
-        toppickphonespan.style.boxShadow = "0 0 20px 5px rgb(180, 0, 0)"
-    }else if(TPPS == 1){
-        TPPS--
-        toppickphonespan.style.boxShadow = "0 0 10px 10px rgb(220, 0, 0)"
-    }
-
-}, 1200)
-
 /*
 
 Their Awards section goes here
