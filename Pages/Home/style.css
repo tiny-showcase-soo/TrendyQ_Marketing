@@ -293,7 +293,7 @@ body{
         height: 40vh;
     }    
     .mission > div > div > h1{
-        font-size: 1.4rem;
+        font-size: 1.2rem;
     }
     .mission > div > div > p{
         font-size: 0.7rem;
@@ -839,7 +839,7 @@ Their Awards section goes here
     width: 100%;
     font-size: 1.5rem;
     color: white;
-    margin: 1.8rem;
+    margin: 2rem;
 }
 
 .exclusive > div > div{
@@ -871,6 +871,10 @@ Their Awards section goes here
         width: 80%;
     }
 
+    .exclusive > div > p{
+        font-size: 25px;
+    }
+
     .exclusive > div > div > div > svg{
         width: 100px;
         height: 100px;
@@ -884,8 +888,8 @@ Their Awards section goes here
         width: 90%;
     }
 
-    .exclusive > div > h2{
-        font-size: 0.8rem;
+    .exclusive > div > p{
+        font-size: 20px;
     }
 
     .exclusive > div > div > div{
