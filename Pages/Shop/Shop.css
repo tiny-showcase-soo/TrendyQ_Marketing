@@ -230,7 +230,7 @@ p{
     width: 320px;
     aspect-ratio: 2/3;
     transform-style: preserve-3d;
-    border: 2px solid rgb(180, 0, 0);
+    border: 2px solid rgb(25, 25, 25);
 }
 
 .product_container > div > div > img{
