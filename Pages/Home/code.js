@@ -113,10 +113,19 @@ window.addEventListener('scroll', function(){
         gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
 
             scale: 0.85,
-            x: -20,
             duration: 0.5
 
         })
+
+        if(laptopwidth.matches){
+
+            gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+                x: -20,
+    
+            })
+
+        }
 
         gsap.to(NavBarTEXT, {
 
@@ -151,10 +160,19 @@ window.addEventListener('scroll', function(){
         gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
 
             scale: 1,
-            x: 0,
             duration: 0.5
 
         })
+
+        if(laptopwidth.matches){
+
+            gsap.to(".navbar > :nth-child(2) > :nth-child(2)" , {
+
+                x: 0,
+    
+            })
+
+        }
 
         gsap.to(NavBarTEXT, {
 
