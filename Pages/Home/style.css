@@ -1109,7 +1109,7 @@ Their Awards section goes here
 
 @media (max-width: 600px){
 
-    .footer > div > svg{
+    .footer > div > :nth-child(3) > svg{
         width: 100px;
         height: 100px;
     }
@@ -1121,6 +1121,10 @@ Their Awards section goes here
     .footer > div > :nth-child(2) > div > img {
         width: 25px;
         height: 25px;
+    }
+
+    .footer > div > :nth-child(3) > p{
+        font-size: 6px;
     }
 
 }
