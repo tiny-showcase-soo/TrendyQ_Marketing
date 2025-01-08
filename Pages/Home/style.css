@@ -43,7 +43,7 @@ body{
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     z-index: 10;
 }
@@ -198,7 +198,7 @@ body{
     display: none;
     flex-direction: column;
     justify-content: center;
-    width: 100dvw;
+    width: 100vw;
     height: 100vh;
     z-index: 11;
     clip-path: url(#dropdownclipP);
@@ -250,7 +250,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
 }
 
@@ -308,7 +308,7 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: 75vh;
     margin-top: 2rem;
     user-select: none;
@@ -400,7 +400,7 @@ body{
     justify-content: center;
     align-items: center;
     text-align: center;
-    width: 100dvw;
+    width: 100vw;
     height: 30vh;
     margin-bottom: 15px;
 }
@@ -446,7 +446,7 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content; /* Temporary */
 }
 
@@ -521,7 +521,7 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: 80vh;
 }
 
@@ -553,7 +553,7 @@ body{
 /* Top Pick */
 
 .toppick{
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     display: flex;
     align-items: center;
@@ -696,7 +696,7 @@ body{
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 100dvw;
+        width: 100vw;
     }
 
     .toppicktitlephone > p{
@@ -708,7 +708,7 @@ body{
         display: flex;
         justify-content: center;
         align-items: center;
-        width: 100dvw;
+        width: 100vw;
         height: 30vh;
     }
 
@@ -737,7 +737,7 @@ body{
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 100dvw;
+        width: 100vw;
         height: max-content;
     }
 
@@ -769,7 +769,7 @@ Their Awards section goes here
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     background-image: url('../../Images/flowerbackground.jpg');
     background-size: cover;
@@ -817,7 +817,7 @@ Their Awards section goes here
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
 }
 
@@ -921,7 +921,7 @@ Their Awards section goes here
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     font-family: "Josefin Sans", serif;
     background-color: rgb(25, 25, 25);
@@ -1036,7 +1036,7 @@ Their Awards section goes here
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     font-family: "Josefin Sans", serif;
     background-color: rgb(25, 25, 25);
@@ -1120,7 +1120,7 @@ Their Awards section goes here
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
+    width: 100vw;
     height: max-content;
     font-family: "Josefin Sans", serif;
     background-color: rgb(25, 25, 25);
