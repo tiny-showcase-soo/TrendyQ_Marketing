@@ -19,7 +19,7 @@ body{
 }
 
 .content{
-    width: 100dvw;
+    width: 100vw;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -46,7 +46,7 @@ p{
     flex-direction: row;
     justify-content: flex-end;
     align-items: center;
-    width: 72.5dvw;
+    width: 72.5vw;
     height: var(--navbar-height);
     background: linear-gradient(90deg,  rgb(180, 0, 0), rgb(220, 0, 0));
     box-shadow: 3px 3px 10px rgba(25, 25, 25, 0.25);
@@ -95,7 +95,7 @@ p{
 
     .navbar{
         justify-content: center;
-        width: 100dvw;
+        width: 100vw;
     }
 
     .navbar > :nth-child(1){
@@ -124,8 +124,8 @@ p{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 100dvw;
-    height: 100dvh;
+    width: 100vw;
+    height: 100vh;
     z-index: 11;
     clip-path: url(#dropdownclipP);   
 }
@@ -176,7 +176,7 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 70dvw;
+    width: 70vw;
     height: 120px;
 }
 
@@ -212,7 +212,7 @@ p{
     grid-template-columns: 33.33% 33.33% 33.33%;
     justify-items: center;
     align-items: center;
-    width: 70dvw;
+    width: 70vw;
     height: max-content;
 }
 
@@ -279,7 +279,7 @@ p{
 
     .product_container{
         grid-template-columns: 50% 50%;
-        width: 100dvw;
+        width: 100vw;
     }
 
 }
@@ -291,7 +291,7 @@ p{
         flex-direction: column;
         justify-content: flex-start;
         align-items: center;
-        width: 90dvw;
+        width: 90vw;
     }
 
     .product_container > div{
