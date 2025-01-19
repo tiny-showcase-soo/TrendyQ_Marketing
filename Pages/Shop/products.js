@@ -17,6 +17,13 @@ let products = [{
 
 }]
 
+if(languageDetect == 1){
+
+    products[0].description = "B Queen 是一种全面的女性健康补充剂，旨在支持内分泌系统并解决各种女性生理问题。它是一种口服保健产品，有助于调节月经疼痛，管理白带，滋养卵巢，平衡激素，增强生育能力，缓解更年期症状，促进血液循环。由天然成分制成，如卡西普法蒂玛提取物、曼加卡尼提取物、葛根提取物、野山药、大豆卵磷脂和蔓越莓粉，B Queen 提供多种健康益处，包括缓解压力、增强女性曲线、改善肤色和补充气血。具有超过20种健康益处，它是女性健康的宝贵产品。"
+    products[1].description = "Red Plus 是一种营养健康饮品，传统上用于支持生物功能调节。它由天然成分制成，包括玛咖提取物、锯棕榈提取物、东革阿里、南瓜籽提取物、柠檬汁粉和青苹果汁粉。它有助于改善血液循环，增强免疫系统，支持身体健康，增强肌肉，恢复皮肤弹性。Red Plus 有助于保持健康个体的力量，并帮助体弱者恢复力量和改善整体身体状况。"
+
+}
+
 products.sort((a, z) => a.name.localeCompare(z.name))
 
 /* front card */
@@ -56,9 +63,15 @@ searchbar.addEventListener('keyup', function(input){
             productImage.alt = `${products[i].alt}`
             productName.textContent = `${products[i].name}`
             productPrice.textContent = `RM ${products[i].price}`
-            productMore.textContent = "More"
             productDescription.textContent = `${products[i].description}`
-            productClose.textContent = "Close"
+
+            if(languageDetect == 1){
+                productMore.textContent = "更多"
+                productClose.textContent = "关闭"
+            }else if(languageDetect == 0){
+                productMore.textContent = "More"
+                productClose.textContent = "Close"
+            }
         
             product_container.appendChild(productFor3D)
             productFor3D.appendChild(productCard)
@@ -137,9 +150,15 @@ searchbar.addEventListener('keyup', function(input){
             productImage.alt = `${search_array[i].alt}`
             productName.textContent = `${search_array[i].name}`
             productPrice.textContent = `RM ${search_array[i].price}`
-            productMore.textContent = "More"
             productDescription.textContent = `${search_array[i].description}`
-            productClose.textContent = "Close"
+
+            if(languageDetect == 1){
+                productMore.textContent = "更多"
+                productClose.textContent = "关闭"
+            }else if(languageDetect == 0){
+                productMore.textContent = "More"
+                productClose.textContent = "Close"
+            }
         
             product_container.appendChild(productFor3D)
             productFor3D.appendChild(productCard)
@@ -217,9 +236,15 @@ for(let i = 0; i < products.length; i++){
     productImage.alt = `${products[i].alt}`
     productName.textContent = `${products[i].name}`
     productPrice.textContent = `RM ${products[i].price}`
-    productMore.textContent = "More"
     productDescription.textContent = `${products[i].description}`
-    productClose.textContent = "Close"
+
+    if(languageDetect == 1){
+        productMore.textContent = "更多"
+        productClose.textContent = "关闭"
+    }else if(languageDetect == 0){
+        productMore.textContent = "More"
+        productClose.textContent = "Close"
+    }
 
     product_container.appendChild(productFor3D)
     productFor3D.appendChild(productCard)

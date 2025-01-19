@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother)
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, MotionPathPlugin)
 
 /* Scroll Smooth */
 
@@ -23,6 +23,35 @@ if(laptopwidth.matches){
     })
 
 }
+
+// loading
+
+let loaderSpan = gsap.to(loadingSpan, {
+    duration: 5,
+    repeat: -1,
+    ease: "none",
+    motionPath: {
+        path: loadingPath,
+        align: loadingPath,
+        alignOrigin: [1, 1]
+    },
+})
+
+loading.style.top = `${window.pageYOffset}px`
+
+window.addEventListener("load", function(){
+
+    loading.style.opacity = "0"
+
+    setTimeout(function(){
+
+        loading.style.display = "none"
+        loaderSpan.kill()
+        body.style.overflowY = "auto"
+
+    }, 1000)
+
+})
 
 /* nav bar & drop down */
 

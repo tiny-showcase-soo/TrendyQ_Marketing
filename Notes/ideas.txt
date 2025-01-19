@@ -1,6 +1,0 @@
-In about us, create a hover SVG effect
-first create a big circular SVG where there is another SVG resembling the titles inside
-once hover on the SVG, it rotates to the side
-as soon as it finishes rotation, a <div> underneath becomes visible and expands quickly with the help of clipPath
-the descriptions appear with GSAP ScrambleText quickly
-

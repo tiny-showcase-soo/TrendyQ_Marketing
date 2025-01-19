@@ -1,9 +1,23 @@
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin, ScrambleTextPlugin, MotionPathPlugin)
+
+const html = document.querySelector('html')
+
 /* Standard match media */
 
 const phonewidth = window.matchMedia('(max-width: 600px)')
 const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
 const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
 const laptopwidth = window.matchMedia('(min-width: 1100px)')
+
+// loading
+
+const loading = document.querySelector('.loading')
+const loadingSpan = document.querySelector('.loading > span')
+const loadingPath = document.querySelector('.loading > svg > path')
+
+// translation
+
+let languageDetect = localStorage.getItem('languageDetect')
 
 /* nav bar & drop down */
 
@@ -32,8 +46,13 @@ const visionh2 = document.querySelector('.vision > h2')
 const visionp = document.querySelector('.vision > div > p')
 const value = document.querySelector('.value')
 const valueheight = parseFloat(getComputedStyle(value).height)
+const valueh2 = document.querySelector('.value > h2')
 const valuep = document.querySelectorAll('.value > p')
 const info = document.querySelector('.info')
 const infoheight = parseFloat(getComputedStyle(info).height)
+const infoH2TEXT = document.querySelector('.info > h2')
+const infoPTEXT = document.querySelectorAll('.info > div > p')
+const navbarText = document.querySelectorAll('.navbar > a')
+const dropdownText = document.querySelectorAll('.dropdown > a')
+const titleH1TEXT = document.querySelector('.title > h1')
 
-let titleH1TEXT = document.querySelector('.title > h1')

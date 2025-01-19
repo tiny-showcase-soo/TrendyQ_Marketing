@@ -1,9 +1,25 @@
+gsap.registerPlugin(ScrollTrigger , ScrollSmoother, MotionPathPlugin)
+
+const html = document.querySelector('html')
+
 // for screen size
 
 const phonewidth = window.matchMedia('(max-width: 600px)')
 const tabletwidth = window.matchMedia('(min-width: 600px) and (max-width: 1100px)')
 const phoneandtabletwidth = window.matchMedia('(max-width: 1100px)')
 const laptopwidth = window.matchMedia('(min-width: 1100px)')
+
+// loading
+
+const loading = document.querySelector('.loading')
+const loadingSpan = document.querySelector('.loading > span')
+const loadingPath = document.querySelector('.loading > svg > path')
+
+// translation
+
+let languageDetect = localStorage.getItem('languageDetect')
+const translation = document.querySelector('.translation')
+const translationBtnTop = parseFloat(getComputedStyle(translation).top)
 
 // for dropdown
 
@@ -42,7 +58,6 @@ const TopBarTEXT = document.querySelectorAll('.navbar > :nth-child(1) > a')
 const NavBarTEXT = document.querySelectorAll('.navbar > :nth-child(2) > a')
 const DropDownTEXT = document.querySelectorAll('.dropdown > a')
 const MissionH1TEXT = document.querySelector('.mission > div > div > h1')
-const MissionPTEXT = document.querySelector('.mission > div > div > p')
 const TopicH2TEXT = document.querySelector('.topic > h2')
 const TopicPTEXT = document.querySelectorAll('.topic > p')
 const DiscoverTEXT = document.querySelectorAll('.discover > div > div > :nth-child(2) > a')
@@ -51,8 +66,7 @@ const TopPickProductNameTEXT = document.querySelectorAll('.toppick > div > :nth-
 const TopPickBtnTEXT = document.querySelector('.toppick > div > :nth-child(3) > a')
 const TopPickPhoneTitleTEXT = document.querySelector('.toppicktitlephone > p')
 const TopPickPhoneBtnTEXT = document.querySelector('.shopnowphone > a')
-const MemberPTEXT = document.querySelectorAll('.member > div > p')
-const MemberATEXT = document.querySelector('.member > div > a')
+const MemberTEXT = document.querySelectorAll('.member > div > :is(p, a)')
 const ExclusiveTitleTEXT = document.querySelector('.exclusive > div > p')
 const ExclusiveDefineTEXT = document.querySelectorAll('.exclusive > div > div > div > p')
 const SummaryQRTEXT = document.querySelectorAll('.summary > div > :nth-child(1) > p')

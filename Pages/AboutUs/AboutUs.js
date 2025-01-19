@@ -1,4 +1,3 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText, MorphSVGPlugin, ScrambleTextPlugin)
 
 /* Scroll Smooth */
 
@@ -23,6 +22,35 @@ if(laptopwidth.matches){
     })
 
 }
+
+// loading
+
+let loaderSpan = gsap.to(loadingSpan, {
+    duration: 5,
+    repeat: -1,
+    ease: "none",
+    motionPath: {
+        path: loadingPath,
+        align: loadingPath,
+        alignOrigin: [1, 1]
+    },
+})
+
+loading.style.top = `${window.pageYOffset}px`
+
+window.addEventListener("load", function(){
+
+    loading.style.opacity = "0"
+
+    setTimeout(function(){
+
+        loading.style.display = "none"
+        loaderSpan.kill()
+        body.style.overflowY = "auto"
+
+    }, 1000)
+
+})
 
 /* nav bar & drop down */
 
@@ -144,83 +172,203 @@ gsap.to(value, {
 
 // Split All Slides' Texts
 
-let missionh2split = new SplitText(missionh2, {type: "words"})
-let missionpsplit = new SplitText(missionp, {type: "words"})
-let visionh2split = new SplitText(visionh2, {type: "words"})
-let visionpsplit = new SplitText(visionp, {type: "words lines"})
+let missionh2split
+let missionpsplit
+let visionh2split
+let visionpsplit
 
-// Creating Chars Color and Opacity Animation
+if(languageDetect == 0){
 
-gsap.from(missionh2split.words, {
+    missionh2split = new SplitText(missionh2, {type: "words"})
+    missionpsplit = new SplitText(missionp, {type: "words"})
+    visionh2split = new SplitText(visionh2, {type: "words"})
+    visionpsplit = new SplitText(visionp, {type: "words lines"})
 
-    opacity: 0.2,
+    gsap.from(missionh2split.words, {
 
-    scrollTrigger: {
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: mission,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.from(missionpsplit.words, {
+    
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: mission,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.set(visionh2split.words, {
+    
+        backgroundColor: "rgba(255, 255, 255, 0.8)"
+    
+    })
+    
+    gsap.from(visionh2split.words, {
+    
+        backgroundColor: "rgba(255, 255, 255, 0)",
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: vision,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.from(visionpsplit.words, {
+    
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: vision,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
 
-        trigger: mission,
-        start: "top bottom-=420",
-        end: "center center",
-        scrub: true,
+}else if(languageDetect == 1){
 
-    },
+    missionh2split = new SplitText(missionh2, {type: "chars"})
+    missionpsplit = new SplitText(missionp, {type: "chars"})
+    visionh2split = new SplitText(visionh2, {type: "chars"})
+    visionpsplit = new SplitText(visionp, {type: "chars lines"})
 
-    stagger: {
-        from: 0,
-        each: 0.3
-    }
+    gsap.from(missionh2split.chars, {
 
-})
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: mission,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.from(missionpsplit.chars, {
+    
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: mission,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.set(visionh2split.chars, {
+    
+        backgroundColor: "rgba(255, 255, 255, 0.8)"
+    
+    })
+    
+    gsap.from(visionh2split.chars, {
+    
+        backgroundColor: "rgba(255, 255, 255, 0)",
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: vision,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
+    
+    gsap.from(visionpsplit.chars, {
+    
+        opacity: 0.2,
+    
+        scrollTrigger: {
+    
+            trigger: vision,
+            start: "top bottom-=420",
+            end: "center center",
+            scrub: true,
+    
+        },
+    
+        stagger: {
+            from: 0,
+            each: 0.3
+        }
+    
+    })
 
-gsap.from(missionpsplit.words, {
-
-    opacity: 0.2,
-
-    scrollTrigger: {
-
-        trigger: mission,
-        start: "top bottom-=420",
-        end: "center center",
-        scrub: true,
-
-    },
-
-    stagger: {
-        from: 0,
-        each: 0.3
-    }
-
-})
-
-gsap.set(visionh2split.words, {
-
-    backgroundColor: "rgba(255, 255, 255, 0.8)"
-
-})
-
-gsap.from(visionh2split.words, {
-
-    backgroundColor: "rgba(255, 255, 255, 0)",
-    opacity: 0.2,
-
-    scrollTrigger: {
-
-        trigger: vision,
-        start: "top bottom-=420",
-        end: "center center",
-        scrub: true,
-
-    },
-
-    stagger: {
-        from: 0,
-        each: 0.3
-    }
-
-})
-
+}
 
 gsap.fromTo(visionpsplit.lines, {
-
+    
     background: "linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 0% )",
 
 },{
@@ -242,26 +390,6 @@ gsap.fromTo(visionpsplit.lines, {
         from: 0,
         each: 9,
 
-    }
-
-})
-
-gsap.from(visionpsplit.words, {
-
-    opacity: 0.2,
-
-    scrollTrigger: {
-
-        trigger: vision,
-        start: "top bottom-=420",
-        end: "center center",
-        scrub: true,
-
-    },
-
-    stagger: {
-        from: 0,
-        each: 0.3
     }
 
 })
@@ -1233,139 +1361,280 @@ gsap.to(".mission > svg > circle", {
 
 })
 
-for(let i = 0; i < valuep.length; i++){
+if(languageDetect == 0){
 
-    if (i == 0){
+    for(let i = 0; i < valuep.length; i++){
 
-        gsap.to(valuep[i], {
+        if (i == 0){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "INTEGRITY",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 1){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "LOYALTY",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 2){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "RESPECT",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 3){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "INITIATIVE",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 4){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "TRUST",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }
+    
+    }    
 
-            duration: 1,
-            scrambleText: {
-        
-                text: "INTEGRITY",
-                chars: "❤🔅✳✔",
-                revealDelay: 0.2,
-                speed: 0.3,
-        
-            },
+}else if(languageDetect == 1){
 
-            scrollTrigger: {
+    for(let i = 0; i < valuep.length; i++){
 
-                trigger: value,
-                start: "center center+=100",
-                end: "center top",
-                scrub: false,
-                toggleActions: "play none none reverse"
-
-            }
-        
-        })
-
-    }else if (i == 1){
-
-        gsap.to(valuep[i], {
-
-            duration: 1,
-            scrambleText: {
-        
-                text: "LOYALTY",
-                chars: "❤🔅✳✔",
-                revealDelay: 0.2,
-                speed: 0.3,
-        
-            },
-
-            scrollTrigger: {
-
-                trigger: value,
-                start: "center center+=100",
-                end: "center top",
-                scrub: false,
-                toggleActions: "play none none reverse"
-
-            }
-        
-        })
-
-    }else if (i == 2){
-
-        gsap.to(valuep[i], {
-
-            duration: 1,
-            scrambleText: {
-        
-                text: "RESPECT",
-                chars: "❤🔅✳✔",
-                revealDelay: 0.2,
-                speed: 0.3,
-        
-            },
-
-            scrollTrigger: {
-
-                trigger: value,
-                start: "center center+=100",
-                end: "center top",
-                scrub: false,
-                toggleActions: "play none none reverse"
-
-            }
-        
-        })
-
-    }else if (i == 3){
-
-        gsap.to(valuep[i], {
-
-            duration: 1,
-            scrambleText: {
-        
-                text: "INITIATIVE",
-                chars: "❤🔅✳✔",
-                revealDelay: 0.2,
-                speed: 0.3,
-        
-            },
-
-            scrollTrigger: {
-
-                trigger: value,
-                start: "center center+=100",
-                end: "center top",
-                scrub: false,
-                toggleActions: "play none none reverse"
-
-            }
-        
-        })
-
-    }else if (i == 4){
-
-        gsap.to(valuep[i], {
-
-            duration: 1,
-            scrambleText: {
-        
-                text: "TRUST",
-                chars: "❤🔅✳✔",
-                revealDelay: 0.2,
-                speed: 0.3,
-        
-            },
-
-            scrollTrigger: {
-
-                trigger: value,
-                start: "center center+=100",
-                end: "center top",
-                scrub: false,
-                toggleActions: "play none none reverse"
-
-            }
-        
-        })
-
-    }
+        if (i == 0){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "诚信",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 1){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "忠诚",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 2){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "尊重",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 3){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "主动性",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }else if (i == 4){
+    
+            gsap.to(valuep[i], {
+    
+                duration: 1,
+                scrambleText: {
+            
+                    text: "诚信",
+                    chars: "❤🔅✳✔",
+                    revealDelay: 0.2,
+                    speed: 0.3,
+            
+                },
+    
+                scrollTrigger: {
+    
+                    trigger: value,
+                    start: "center center+=100",
+                    end: "center top",
+                    scrub: false,
+                    toggleActions: "play none none reverse"
+    
+                }
+            
+            })
+    
+        }
+    
+    }    
 
 }
-

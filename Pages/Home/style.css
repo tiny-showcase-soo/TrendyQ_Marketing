@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Neonderthaw&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('../../Fonts/satoshi.css');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200..900&display=swap');
 
 *{
     padding: 0;
@@ -7,7 +8,7 @@
 }
 
 body{
-    overflow-x: hidden;
+    overflow: hidden;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
     background-color: white;
@@ -16,6 +17,50 @@ body{
 ::selection{
     background-color: rgb(180, 0, 0);
     color: white;
+}
+
+h1{
+    font-size: 30px;
+}
+
+h2{
+    font-size: 23px;
+}
+
+p, a{
+    font-size: 14px;
+}
+
+@media (min-width: 600px) and (max-width: 1100px){
+
+    h1{
+        font-size: 25px;
+    }
+    
+    h2{
+        font-size: 20px;
+    }
+    
+    p, a{
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 600px){
+    
+    h1{
+        font-size: 19px;
+    }
+    
+    h2{
+        font-size: 16px;
+    }
+    
+    p, a{
+        font-size: 14px;
+    }
+
 }
 
 /*
@@ -32,6 +77,43 @@ body{
         display: none;
     }
 
+}
+
+/* loading */
+
+.loading{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+    z-index: 15;
+    transition: opacity 1s linear;
+}
+
+.loading > span {
+    position: relative;
+    left: 100%;
+    background-color: rgb(25, 25, 25);
+    width: 20px;
+    aspect-ratio: 1/1;
+}
+
+/* translation */
+
+.translation{
+    position: absolute;
+    top: 85dvh;
+    right: 5dvw;
+    width: 50px;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    z-index: 10;
 }
 
 /* navbar */
@@ -63,8 +145,7 @@ body{
     text-decoration: none;
     text-align: center;
     transition: color 0.5s linear;
-    font-size: 0.75rem;
-    margin: 0.3rem 1rem 0.3rem 1rem;
+    margin: 4.8px 16px 4.8px 16px;
 }
 
 .navbar > :nth-child(1) > a > svg {
@@ -126,7 +207,7 @@ body{
 .navbar > :nth-child(2) > a{
     color: white;
     text-decoration: none;
-    margin: 0 2rem 0 2rem;
+    margin: 0 32px 0 32px;
     transition: color 0.5s linear;
     font-size: 17px;
 }
@@ -156,7 +237,7 @@ body{
     }
 
     .navbar > :nth-child(1) > a{
-        font-size: 0.6rem;
+        font-size: 12px;
     }
 
     .navbar > :nth-child(2){
@@ -182,11 +263,11 @@ body{
 @media (max-width: 600px){
 
     .navbar > :nth-child(1) > a{
-        font-size: 0.5rem;
+        font-size: 10px;
     }
 
     .navbar > :nth-child(2) > a{
-        margin: 0 0.5rem 0 auto;
+        margin: 0 8px 0 auto;
     }
 
 }
@@ -208,7 +289,7 @@ body{
     color: white;
     text-decoration: none;
     font-weight: 600;
-    margin: 2rem 0 0 0;
+    margin: 32px 0 0 0;
     transition: color 0.5s linear;
 }
 
@@ -230,10 +311,10 @@ body{
         background: linear-gradient(135deg, rgba(220, 0, 0, 0.8) 20%, rgb(180, 0, 0));
     }
     .dropdown > svg{
-        margin-right: 1rem;
+        margin-right: 16px;
     }
     .dropdown > a{
-        margin-right: 1rem;
+        margin-right: 16px;
     }
 }
 
@@ -273,18 +354,13 @@ body{
     width: 50%;
 }
 
-.mission > div > div > h1{
-    font-size: 2.8rem;
-}
-
-.mission > div > div > p{
-    font-size: 1.5rem;
-}
-
 @media (min-width: 600px) and (max-width: 1100px){
     .mission > div{
         width: 100%;
         height: 60vh;
+    }
+    .mission > div > div > h1{
+        font-size: 25px;
     }
 }
 
@@ -294,10 +370,7 @@ body{
         height: 40vh;
     }    
     .mission > div > div > h1{
-        font-size: 1.2rem;
-    }
-    .mission > div > div > p{
-        font-size: 0.7rem;
+        font-size: 19px;
     }
 }
 
@@ -310,7 +383,7 @@ body{
     align-items: center;
     width: 100vw;
     height: 75vh;
-    margin-top: 2rem;
+    margin-top: 32px;
     user-select: none;
 }
 
@@ -405,23 +478,9 @@ body{
     margin-bottom: 15px;
 }
 
-.topic > h2{
-    font-size: 1.7rem;
-}
-
-.topic > p{
-    font-size: 0.95rem;
-}
-
 @media (min-width: 600px) and (max-width: 1100px){
     .topic{
         height: 20vh;
-    }
-    .topic > h2{
-        font-size: 1.5rem;
-    }
-    .topic > p{
-        font-size: 1rem;
     }
 }
 
@@ -430,12 +489,10 @@ body{
         height: 10vh;
     }
     .topic > h2{
-        font-size: 1rem;
         letter-spacing: -0.5px;
     }
     .topic > p{
-        font-size: 0.55rem;
-        letter-spacing: -0.2px;
+        text-align: center;
     }
 }
 
@@ -596,13 +653,12 @@ body{
 }
 
 .toppick > div > :nth-child(1) > p{
-    font-size: 1.7rem;
+    font-size: 23px; /* special h2 */
     margin: 5%;
 }
 
 .toppick > div > :nth-child(3) > a{
     position: relative;
-    font-size: 1rem;
     color: rgb(15, 15, 15);;
     text-decoration: none;
     border: 1px solid rgb(15, 15, 15);;
@@ -652,7 +708,6 @@ body{
 }
 
 .toppick > div > :nth-child(2) > div > :nth-child(2) > p{
-    font-size: 1rem;
     margin: 20px;
 }
 
@@ -662,8 +717,8 @@ body{
         user-select: none;
     }
 
-    .toppick > div > :nth-child(1) > h2{
-        font-size: 1.5rem;
+    .toppick > div > :nth-child(1) > p{
+        font-size: 20px; /* special h2 */
     }
 
     .toppick > div > :nth-child(2) > div > :nth-child(1) > img{
@@ -700,8 +755,8 @@ body{
     }
 
     .toppicktitlephone > p{
-        font-size: 1rem;
-        margin: 2rem;
+        font-size: 16px; /* special h2 */
+        margin: 32px;
     }
 
     .toppickphone{
@@ -745,8 +800,8 @@ body{
         color: rgb(15, 15, 15);;
         text-decoration: none;
         border: 1px solid rgb(15, 15, 15);;
-        padding: 0.5rem 1rem 0.5rem 1rem;
-        margin: 2rem;
+        padding: 8px 16px 8px 16px;
+        margin: 32px;
         transition: color 0.5s linear, border-color 0.5s linear;
     }
 
@@ -782,33 +837,20 @@ Their Awards section goes here
     justify-content: center;
     width: 70%;
     height: max-content;
-    margin: 2rem 0 2rem 0;
+    margin: 32px 0 32px 0;
 }
 
 .member > div > p{
-    font-size: 1.5rem;
+    font-size: 23px; /* special h2 */
     text-align: center;
     color: white;
 }
 
 .member > div > a{
-    font-size: 1rem;
     color: white;
     text-decoration: none;
-    padding: 0.5rem;
-    margin: 1rem 0 0 0;
-}
-
-@media (max-width: 600px) {
-
-    .member > div > p{
-        font-size: 1rem;
-    }
-
-    .member > div > a{
-        font-size: 0.7rem;
-    }
-
+    padding: 8px;
+    margin: 16px 0 0 0;
 }
 
 /* Exclusive */
@@ -828,7 +870,7 @@ Their Awards section goes here
     align-items: center;
     width: 70%;
     height: max-content;
-    margin: 2rem;
+    margin: 32px;
     border-radius: 11px;
     background: radial-gradient(rgb(220, 0, 0) 60%, rgb(180, 0, 0));
 }
@@ -837,10 +879,10 @@ Their Awards section goes here
     display: flex;
     justify-content: center;
     align-items: center;
+    font-size: 23px; /* special h2 */
     width: 100%;
-    font-size: 1.5rem;
     color: white;
-    margin: 2rem;
+    margin: 32px;
 }
 
 .exclusive > div > div{
@@ -873,7 +915,7 @@ Their Awards section goes here
     }
 
     .exclusive > div > p{
-        font-size: 25px;
+        font-size: 20px; /* special h2 */
     }
 
     .exclusive > div > div > div > svg{
@@ -890,7 +932,7 @@ Their Awards section goes here
     }
 
     .exclusive > div > p{
-        font-size: 20px;
+        font-size: 16px; /* special h2 */
     }
 
     .exclusive > div > div > div{
@@ -901,10 +943,6 @@ Their Awards section goes here
     .exclusive > div > div > div > svg{
         width: 70px;
         height: 70px;
-    }
-
-    .exclusive > div > div > div > p{
-        font-size: 0.6rem;
     }
 
 }
@@ -937,19 +975,18 @@ Their Awards section goes here
     width: 70%;
     height: max-content;
     border-bottom: 1px solid white;
-    margin: 2rem 0 2rem 0;
+    margin: 32px 0 32px 0;
 }
 
 .summary > div > :nth-child(1){
     width: max-content;
     height: 100%;
-    margin: 1rem auto 1rem 1rem;
+    margin: 16px auto 16px 16px;
 }
 
 .summary > div > div > p{
-    font-size: 1rem;
     color: white;
-    margin: 1rem 0 1rem 0;
+    margin: 16px 0 16px 0;
 }
 
 .summary > div > :nth-child(2){
@@ -966,20 +1003,19 @@ Their Awards section goes here
     align-items: flex-end;
     width: 150px;
     height: 150px;
-    margin: 1rem;
+    margin: 16px;
 }
 
 .summary > div > div > div > p{
-    font-size: 1rem;
     color: white;
-    margin: 1rem 0 1rem 0;
+    margin: 16px 0 16px 0;
 }
 
 .summary > div > div > div > a{
-    font-size: 0.8rem;
+    font-size: 12px;
     text-decoration: none;
     color: white;
-    margin: 0.7rem 0 0.7rem 0;
+    margin: 11px 0 11px 0;
 }
 
 .summary > div > :nth-child(1) > img{
@@ -1004,8 +1040,8 @@ Their Awards section goes here
 @media (max-width: 600px){
 
     .summary > div > div > p{
-        font-size: 0.45rem;
-        margin: 0.6rem 0 0.6rem 0;
+        font-size: 7px;
+        margin: 9px 0 9px 0;
     }
 
     .summary > div > :nth-child(2) > div{
@@ -1014,13 +1050,13 @@ Their Awards section goes here
     }
 
     .summary > div > div > div > p{
-        font-size: 0.45rem;
-        margin: 0.6rem 0 0.5rem 0;
+        font-size: 7px;
+        margin: 8px 0 8px 0;
     }
 
     .summary > div > div > div > a{
-        font-size: 0.3rem;
-        margin: 0.4rem 0 0.4rem 0;
+        font-size: 5px;
+        margin: 6px 0 6px 0;
     }
 
     .summary > div > :nth-child(1) > img{
@@ -1053,7 +1089,7 @@ Their Awards section goes here
 }
 
 .footer > div > div > p{
-    font-size: 1rem;
+    font-size: 14px;
     color: white;
 }
 
@@ -1090,13 +1126,13 @@ Their Awards section goes here
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    margin: 0.5rem;
+    margin: 8px;
 }
 
 .footer > div > :nth-child(3) > p{
     position: relative;
     top: -15px;
-    font-size: 12px;
+    font-size: 14px;
 }
 
 @media(max-width: 1100px){
@@ -1115,7 +1151,7 @@ Their Awards section goes here
     }
 
     .footer > div > div > p{
-        font-size: 0.45rem;
+        font-size: 7px;
     }
 
     .footer > div > :nth-child(2) > div > img {
@@ -1124,7 +1160,7 @@ Their Awards section goes here
     }
 
     .footer > div > :nth-child(3) > p{
-        font-size: 6px;
+        font-size: 7px;
     }
 
 }
@@ -1151,7 +1187,7 @@ Their Awards section goes here
 }
 
 .copyright > div > p{
-    font-size: 0.5rem;
+    font-size: 8px;
     color: white;
 }
 
