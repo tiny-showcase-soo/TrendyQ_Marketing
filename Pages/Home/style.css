@@ -19,10 +19,6 @@ body{
     color: white;
 }
 
-img{
-    mix-blend-mode: darken;
-}
-
 h1{
     font-size: 30px;
 }
