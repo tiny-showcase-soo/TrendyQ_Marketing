@@ -28,6 +28,10 @@ body{
     align-items: center;
 }
 
+img{
+    mix-blend-mode: darken;
+}
+
 h1{
     font-size: 30px;
 }
