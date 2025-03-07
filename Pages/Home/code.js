@@ -16,6 +16,7 @@ if(laptopwidth.matches){
         content: ".content",
         smoothTouch: 0.01,
         normalizeScroll: true,
+        speed: 0.3
     })
 
 }
