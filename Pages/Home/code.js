@@ -15,7 +15,7 @@ if(laptopwidth.matches){
         wrapper: ".wrap",
         content: ".content",
         smoothTouch: 0.01,
-        normalizeScroll: true
+        normalizeScroll: true,
     })
 
 }
@@ -89,7 +89,7 @@ if(dropdownHeight > dropdownWidth){
 }
 
 opendropdown.onclick = function(){
-    dropdown.style.top = `${window.pageYOffset}px`
+    dropdown.style.top = `${window.scrollY}px`
     dropdown.style.display = "flex"
     body.style.overflowY = "hidden"
 
@@ -241,18 +241,16 @@ let navbarscroll = ScrollTrigger.create({
         end: "+=5000"
 })
 
-/*
-gsap.to(dropdown, {
-    scrollTrigger: {
-        trigger: dropdown,
-        pin: true,
-        pinSpacing: false,
-        toggleActions: "play none none none",
-        start: "top top",
-        end: "+=4000"
-    }
-})
-*/
+// gsap.to(dropdown, {
+//     scrollTrigger: {
+//         trigger: dropdown,
+//         pin: true,
+//         pinSpacing: false,
+//         toggleActions: "play none none none",
+//         start: "top top",
+//         end: "+=4000"
+//     }
+// })
 
 // Slide Show
 

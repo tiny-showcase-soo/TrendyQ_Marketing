@@ -79,6 +79,12 @@ p, a{
 
 }
 
+/* content */
+
+.content{
+    position: relative;
+}
+
 /* loading */
 
 .loading{
@@ -276,7 +282,8 @@ p, a{
 /* drop down */
 
 .dropdown{
-    position: absolute;
+    position: fixed;
+    top: 0;
     display: none;
     flex-direction: column;
     justify-content: center;

@@ -1,6 +1,6 @@
 let products = [{
 
-    image: "../../Images/product12.jpg",
+    image: "../../Images/BQueen.png",
     alt: "B Queen",
     name: "B Queen",
     price: 319,
@@ -9,7 +9,7 @@ let products = [{
 },
 {
 
-    image: "../../Images/product11.jpg",
+    image: "../../Images/RedPlus.png",
     alt: "Red Plus",
     name: "Red Plus",
     price: 319,
